@@ -3,7 +3,7 @@ import {createFileRoute} from '@tanstack/react-router';
 export const Route = createFileRoute('/')({component: LandingPage});
 
 //Content:
-import {fullName} from "shared-data/about-me";
+import {fullName} from "@my-portfolio/shared-data/about-me";
 
 //Page
 function LandingPage()
