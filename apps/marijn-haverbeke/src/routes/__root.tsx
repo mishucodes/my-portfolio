@@ -1,8 +1,11 @@
+//Basic Imports:
 import {HeadContent, Scripts, createRootRoute} from '@tanstack/react-router';
 import {TanStackRouterDevtoolsPanel} from '@tanstack/react-router-devtools';
 import {TanStackDevtools} from '@tanstack/react-devtools';
 import appCss from '../styles.css?url';
 
+//Content:
+import {aboutMyself, fullName, roleTitles} from '@my-portfolio/shared-data/about-me';
 //Components:
 import {ThemeProvider} from '#/components/ui/theme/theme-provider';
 import {Header} from '#/components/header';
@@ -17,7 +20,8 @@ export const Route = createRootRoute(
                     [
                         {charSet: 'utf-8'},
                         {name: 'viewport', content: 'width=device-width, initial-scale=1'},
-                        {title: 'TanStack Start Starter'},
+                        {title: `${fullName} | ${roleTitles.join(", ")}`},
+                        {name: "description", content: aboutMyself}
                     ],
                 links: [{rel: 'stylesheet', href: appCss}],
             }),
