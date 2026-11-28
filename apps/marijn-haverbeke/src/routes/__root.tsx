@@ -3,6 +3,12 @@ import {TanStackRouterDevtoolsPanel} from '@tanstack/react-router-devtools';
 import {TanStackDevtools} from '@tanstack/react-devtools';
 import appCss from '../styles.css?url';
 
+//Components:
+import {ThemeProvider} from '#/components/ui/theme/theme-provider';
+import {Header} from '#/components/header';
+import {Footer} from '#/components/footer';
+
+//Metadata:
 export const Route = createRootRoute(
     {
         head: () => (
@@ -18,16 +24,24 @@ export const Route = createRootRoute(
         shellComponent: RootDocument,
     });
 
+//Layout:
 function RootDocument({children}: {children: React.ReactNode})
 {
     return (
-        <html lang="en">
+        <html lang="en" suppressHydrationWarning>
             <head>
                 <HeadContent />
             </head>
             <body>
-                {children}
-                <TanStackDevtools config={{position: 'bottom-right'}} plugins={[{name: 'Tanstack Router', render: <TanStackRouterDevtoolsPanel />}]}/>
+                <ThemeProvider defaultTheme="system" storageKey="theme">
+                    <Header/>
+                    {children}
+                    <Footer/>
+                </ThemeProvider>
+                <TanStackDevtools
+                    config={{position: 'bottom-right'}}
+                    plugins={[{name: 'Tanstack Router', render: <TanStackRouterDevtoolsPanel />}]}
+                />
                 <Scripts />
             </body>
         </html>
