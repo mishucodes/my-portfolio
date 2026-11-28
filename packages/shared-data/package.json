@@ -1,6 +1,11 @@
 {
   "name": "shared-data",
-  "version": "1.0.0",
-  "scripts": {},
-  "type": "module"
+  "type": "module",
+  "private": "true",
+  "exports": {
+    "./about-me": "./data/about-me.ts",
+    "./tech-stack": "./data/tech-stack.ts",
+    "./projects": "./data/projects.ts",
+    "./my-writings": "./data/my-writings.ts"
+  }
 }
