@@ -6,7 +6,7 @@ import { ModeToggle } from "./ui/theme/mode-toggle";
 export function Header()
 {
     return(
-        <header className='bg-red-500/5 p-5 flex flex-col gap-2'>
+        <header className='bg-red-500/5 p-10 flex flex-col gap-2'>
             <div className='flex justify-between items-center'>
                 <h1 className='font-bold text-3xl sm:text-5xl'>{fullName}</h1>
                 <ModeToggle/>

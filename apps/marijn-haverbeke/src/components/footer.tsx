@@ -3,7 +3,7 @@ import {aboutMyself, groupedLinks} from "@my-portfolio/shared-data/about-me";
 export function Footer()
 {
     return(
-        <footer className="p-5 flex flex-col gap-1">
+        <footer className="p-10 flex flex-col gap-1">
             <hr />
             <br />
             <h2 className="font-bold text-2xl">About</h2>
