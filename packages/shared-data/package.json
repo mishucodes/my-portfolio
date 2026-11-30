@@ -5,6 +5,7 @@
   "exports": {
     "./about-me": "./data/about-me.ts",
     "./tech-stack": "./data/tech-stack.ts",
+    "./career": "./data/career.ts",
     "./projects": "./data/projects.ts",
     "./my-writings": "./data/my-writings.ts"
   }
