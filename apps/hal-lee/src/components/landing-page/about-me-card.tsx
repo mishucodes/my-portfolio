@@ -1,8 +1,5 @@
-//Dependencies:
-import {cn} from "cn";
 //Content:
-import {aboutMyself, availability, fullName, groupedLinks, monochromePortrait, roleTitles} from "@my-portfolio/shared-data/about-me";
-import {currentlyLearning, techStack, wantToExplore} from "@my-portfolio/shared-data/tech-stack";
+import {aboutMyself, fullName, groupedLinks, monochromePortrait, personalFacts, roleTitles} from "@my-portfolio/shared-data/about-me";
 
 //Receipt Edge:
 const receiptTeeth =
@@ -11,14 +8,6 @@ const receiptTeeth =
         "linear-gradient(135deg, transparent 50%, var(--card) 51%) 0 0 / 10px 5px repeat-x, " +
         "linear-gradient(225deg, transparent 50%, var(--card) 51%) 5px 0 / 10px 5px repeat-x",
 };
-
-//Skill Lists:
-const skillLists =
-[
-    {heading: "Tech stack", items: techStack},
-    {heading: "Currently learning", items: currentlyLearning},
-    {heading: "Want to explore", items: wantToExplore},
-];
 
 //About Me Card:
 export function AboutMeCard()
@@ -39,19 +28,18 @@ export function AboutMeCard()
                     </figure>
                     <p className="text-sm leading-snug">{aboutMyself}</p>
                 </section>
-                {skillLists.map(({heading, items}) => (
-                    <section key={heading} className="flex flex-col gap-3 pt-5 border-t border-dashed border-card-foreground/30">
-                        <h3 className="font-mono text-sm font-medium uppercase">{heading}</h3>
-                        <dl className="flex flex-col gap-2 text-xs">
-                            {items.map(({label, value}) => (
-                                <div key={label}>
-                                    <dt className="font-mono uppercase text-card-foreground/60">{label}</dt>
-                                    <dd>{value}</dd>
-                                </div>
-                            ))}
-                        </dl>
-                    </section>
-                ))}
+                <hr className="border-dashed border-card-foreground/30"/>
+                <dl className="flex flex-col gap-3 font-mono text-xs font-medium">
+                    {personalFacts.map(({label, value}) => (
+                        <div key={label} className="flex items-center gap-1">
+                            <dt className="flex-1 flex items-center gap-1 uppercase">
+                                {label}
+                                <span aria-hidden="true" className="flex-1 border-t border-dotted border-card-foreground/30"/>
+                            </dt>
+                            <dd className="text-right">{value}</dd>
+                        </div>
+                    ))}
+                </dl>
                 <hr className="border-dashed border-card-foreground/30"/>
                 <ul className="flex flex-col font-mono text-xs leading-4.5">
                     {groupedLinks.map(({label, href}) => (
