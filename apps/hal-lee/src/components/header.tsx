@@ -33,7 +33,9 @@ export function Header()
                         <FaTwitter className="h-7 w-7"/>
                     </a>
                 </nav>
-                <ModeToggle className="hidden sm:block"/>
+                <div className="hidden sm:block">
+                    <ModeToggle/>
+                </div>
             </div>
         </header>
     )
