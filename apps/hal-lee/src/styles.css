@@ -1,5 +1,6 @@
 
 @import "tailwindcss";
+@source "../../../packages/shared-data";
 
 * {
   box-sizing: border-box;
