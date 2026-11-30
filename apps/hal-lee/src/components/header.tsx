@@ -19,9 +19,9 @@ export function Header()
             <Link to="/" className="text-xl">{fullName}</Link>
             <div className="flex justify-center items-center gap-10">
                 <nav className="flex justify-center items-center gap-4">
-                    <Link to="/" className={cn(buttonVariants({variant: "outline"}), "text-lg flex justify-center items-center gap-2.5")}>
-                        Writings
-                        <NotebookPen className="size-4"/>
+                    <Link to="/" className={cn(buttonVariants({variant: "outline"}), "text-sm flex justify-center items-center gap-2.5")}>
+                        Blogs
+                        <NotebookPen/>
                     </Link>
                     <a href={githubProfileLink} target="__blank" referrerPolicy="no-referrer">
                         <FaGithub className="h-7 w-7"/>
@@ -33,7 +33,7 @@ export function Header()
                         <FaTwitter className="h-7 w-7"/>
                     </a>
                 </nav>
-                <ModeToggle/>
+                <ModeToggle className="hidden sm:block"/>
             </div>
         </header>
     )
