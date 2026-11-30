@@ -6,6 +6,7 @@ import appCss from '../styles.css?url';
 //Components:
 import {ThemeProvider} from '#/components/ui/theme/theme-provider';
 import {Header} from '#/components/header';
+import {CuttingMat} from '#/components/cutting-mat';
 
 //Metadata:
 export const Route = createRootRoute(
@@ -33,8 +34,13 @@ function RootDocument({ children }: {children: React.ReactNode})
             </head>
             <body>
                 <ThemeProvider defaultTheme="system" storageKey="theme">
-                    <Header/>
-                    {children}
+                    <div className="min-h-screen flex flex-col">
+                        <div className="h-6 px-4 lg:px-8">
+                            <div className="mx-auto w-[round(down,100%,20px)] h-full border-x border-grid-line"/>
+                        </div>
+                        <Header/>
+                        <CuttingMat>{children}</CuttingMat>
+                    </div>
                 <TanStackDevtools config={{position: 'bottom-right'}} plugins={[{name: 'Tanstack Router', render: <TanStackRouterDevtoolsPanel />}]}/>
                 <Scripts />
                 </ThemeProvider>

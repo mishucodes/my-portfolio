@@ -59,6 +59,7 @@ body {
   --color-card: var(--card);
   --color-foreground: var(--foreground);
   --color-background: var(--background);
+  --color-grid-line: var(--grid-line);
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
@@ -70,6 +71,7 @@ body {
 
 :root {
   --background: oklch(56.92% 0.0650 157.25);
+  --grid-line: oklch(61.92% 0.0650 157.25);
   --foreground: oklch(0.985 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
@@ -105,6 +107,7 @@ body {
 
 .dark {
   --background: oklch(36.92% 0.0650 157.25);
+  --grid-line: oklch(41.92% 0.0650 157.25);
   --foreground: oklch(0.900 0 0);
   --card: oklch(0.205 0 0);
   --card-foreground: oklch(0.985 0 0);
@@ -147,4 +150,11 @@ body {
   html {
     @apply font-sans;
   }
+}
+
+@utility cutting-mat {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 20px 20px;
 }
