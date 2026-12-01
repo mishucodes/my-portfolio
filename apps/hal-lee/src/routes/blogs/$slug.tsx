@@ -1,9 +1,40 @@
-import { createFileRoute } from '@tanstack/react-router'
+//Lib Functions:
+import {getBlog} from '#/lib/blogs';
+//Content:
+import {fullName} from '@my-portfolio/shared-data/about-me';
+//Router:
+import {createFileRoute, notFound} from '@tanstack/react-router';
+//Components:
+import {BlogHeader} from '#/components/blog-page/blog-header';
+import {BlogContent} from '#/components/blog-page/blog-content';
 
-export const Route = createFileRoute('/blogs/$slug')({
-  component: RouteComponent,
-})
+export const Route = createFileRoute('/blogs/$slug')(
+    {
+        component: BlogPage,
+        loader: ({params}) =>
+        {
+            const blog = getBlog(params.slug);
+            if(blog === null) throw notFound();
+            return blog;
+        },
+        head: ({loaderData}) => (
+            {
+                meta: loaderData ? [{title: `${loaderData.title} | ${fullName}`}, {name: 'description', content: loaderData.summary}] : [],
+            }),
+    })
 
-function RouteComponent() {
-  return <div>Hello "/blogs/$slug-id"!</div>
+
+//Blog Page:
+function BlogPage()
+{
+    const blog = Route.useLoaderData();
+    return (
+        <main className="px-4 py-10 md:py-16">
+            <article className="mx-auto max-w-2xl flex flex-col gap-10 p-6 md:p-12 rounded-sm bg-card text-card-foreground drop-shadow-[4px_4px_8px_rgba(0,0,0,0.15)] dark:drop-shadow-[4px_4px_8px_rgba(0,0,0,0.4)]">
+                <BlogHeader blog={blog}/>
+                <hr className="border-dashed border-card-foreground/30"/>
+                <BlogContent content={blog.content}/>
+            </article>
+        </main>
+    );
 }
