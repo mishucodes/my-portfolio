@@ -7,6 +7,7 @@
     "./tech-stack": "./data/tech-stack.ts",
     "./career": "./data/career.ts",
     "./projects": "./data/projects.ts",
-    "./my-writings": "./data/my-writings.ts"
+    "./my-writings": "./data/my-writings.ts",
+    "./my-videos": "./data/my-videos.ts"
   }
 }
