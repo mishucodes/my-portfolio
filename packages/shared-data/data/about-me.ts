@@ -18,6 +18,9 @@ export const personalFacts =
 //Images:
 export {default as monochromePortrait} from "../images/my-images/portrait-monochrome.png";
 
+//Documents:
+export {default as cvFile} from "../CV.pdf";
+
 //Links:
 export const githubProfileLink = "https://github.com/mishucodes";
 export const linkedinProfileLink = "https://www.linkedin.com/in/manishgoyal-dev/";
