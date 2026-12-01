@@ -3,8 +3,8 @@ import {fullName} from "@my-portfolio/shared-data/about-me";
 import {projects} from "@my-portfolio/shared-data/projects";
 //Components:
 import {Layers} from "lucide-react";
-import {Book} from "./highlighted-projects/book";
-import {ContentsPage} from "./highlighted-projects/contents-page";
+import {Book} from "./book/book";
+import {ContentsPage} from "./book/contents-page";
 import {ProjectPage} from "./highlighted-projects/project-page";
 import {ScreenshotPage} from "./highlighted-projects/screenshot-page";
 
