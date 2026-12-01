@@ -4,6 +4,7 @@ import {cn} from "cn";
 //Components:
 import {ChevronLeft, ChevronRight, X} from "lucide-react";
 import {Button} from "#/components/ui/button";
+import {playPageTurnSound, playSound, preloadSounds} from "#/lib/sounds";
 import {BookCover} from "./book-cover";
 import {BookLeaf} from "./book-leaf";
 import {BookPage} from "./book-page";
@@ -13,11 +14,12 @@ type BookProps =
     title: string,
     author: string,
     coverClassName: string,
+    coverIllustration: React.ReactNode,
     renderPages: (goToPage: (pageNumber: number) => void) => React.ReactNode[],
 };
 
 //Book:
-export function Book({title, author, coverClassName, renderPages}: BookProps)
+export function Book({title, author, coverClassName, coverIllustration, renderPages}: BookProps)
 {
     const dialogRef = useRef<HTMLDialogElement>(null);
     const [currentLeaf, setCurrentLeaf] = useState(0);
@@ -35,7 +37,14 @@ export function Book({title, author, coverClassName, renderPages}: BookProps)
 
     function turnTo(leaf: number)
     {
-        setCurrentLeaf(Math.max(0, Math.min(leaf, leafCount)));
+        const nextLeaf = Math.max(0, Math.min(leaf, leafCount));
+        if(nextLeaf === currentLeaf) return;
+
+        if(nextLeaf === 0) void playSound("bookClose");
+        else if(currentLeaf === 0) void playSound("bookOpen");
+        else void playPageTurnSound();
+
+        setCurrentLeaf(nextLeaf);
     }
 
     function goToPage(pageNumber: number)
@@ -46,16 +55,23 @@ export function Book({title, author, coverClassName, renderPages}: BookProps)
 
     function openBook()
     {
+        void preloadSounds();
         dialogRef.current?.showModal();
         setTimeout(() =>
         {
-            if(dialogRef.current?.open) setCurrentLeaf(1);
+            if(dialogRef.current?.open) turnTo(1);
         }, 150);
     }
 
     function closeBook()
     {
         dialogRef.current?.close();
+    }
+
+    function handleClose()
+    {
+        if(currentLeaf > 0) void playSound("bookClose");
+        setCurrentLeaf(0);
     }
 
     function handleKeyDown(event: React.KeyboardEvent<HTMLDialogElement>)
@@ -72,13 +88,13 @@ export function Book({title, author, coverClassName, renderPages}: BookProps)
     return(
         <>
             <button type="button" aria-haspopup="dialog" onClick={openBook} className="w-75 shrink-0 aspect-3/4 cursor-pointer drop-shadow-[4px_4px_8px_rgba(0,0,0,0.15)] dark:drop-shadow-[4px_4px_8px_rgba(0,0,0,0.4)] transition-transform hover:-translate-y-1 hover:-rotate-1 motion-reduce:transition-none">
-                <BookCover title={title} author={author} className={coverClassName}/>
+                <BookCover title={title} author={author} illustration={coverIllustration} className={coverClassName}/>
             </button>
 
             <dialog
                 ref={dialogRef}
                 aria-labelledby={`${id}-title`}
-                onClose={() => setCurrentLeaf(0)}
+                onClose={handleClose}
                 onKeyDown={handleKeyDown}
                 onClick={handleBackdropClick}
                 className="size-full max-w-none max-h-none p-0 bg-transparent text-foreground open:flex flex-col backdrop:bg-black/50 backdrop:backdrop-blur-sm"
@@ -102,7 +118,7 @@ export function Book({title, author, coverClassName, renderPages}: BookProps)
                                 leafCount={leafCount}
                                 currentLeaf={currentLeaf}
                                 onTurn={turnTo}
-                                front={<BookCover title={title} author={author} className={coverClassName}/>}
+                                front={<BookCover title={title} author={author} illustration={coverIllustration} className={coverClassName}/>}
                                 back={
                                     <div className={cn("size-full p-3 pr-0 rounded-[12px_4px_4px_12px]", coverClassName)}>
                                         <div className="size-full rounded-l-lg bg-black/15"/>

@@ -2,6 +2,7 @@
 import {fullName} from "@my-portfolio/shared-data/about-me";
 import {projects} from "@my-portfolio/shared-data/projects";
 //Components:
+import {Layers} from "lucide-react";
 import {Book} from "./highlighted-projects/book";
 import {ContentsPage} from "./highlighted-projects/contents-page";
 import {ProjectPage} from "./highlighted-projects/project-page";
@@ -14,7 +15,8 @@ export function HighlightedProjectsCard()
         <Book
             title="Highlighted projects"
             author={fullName}
-            coverClassName="bg-rose-900 text-rose-50 dark:bg-rose-950"
+            coverClassName="bg-linear-to-b from-violet-100 to-violet-300 text-violet-800 dark:from-violet-900 dark:to-violet-950 dark:text-violet-200"
+            coverIllustration={<Layers size={128} strokeWidth={2} absoluteStrokeWidth className="opacity-80"/>}
             renderPages={(goToPage) =>
             [
                 <ContentsPage
