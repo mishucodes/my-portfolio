@@ -158,3 +158,17 @@ body {
     linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
   background-size: 20px 20px;
 }
+
+.book-leaf {
+  transition: transform 700ms ease-in-out, z-index 0s linear 350ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .book-leaf {
+    transition: none;
+  }
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
