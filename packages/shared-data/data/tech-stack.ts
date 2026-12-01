@@ -10,6 +10,7 @@ export const techStack =
 
 export const currentlyLearning =
 [
+    {label: "Core", value: "PNPM Workspaces & Turborepo"},
     {label: "Backend", value: "Express.js & REST API design"},
     {label: "Networking", value: "Computer Networking Fundamentals"},
 ];
