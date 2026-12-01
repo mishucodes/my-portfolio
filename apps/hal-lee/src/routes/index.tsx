@@ -6,7 +6,7 @@ import {AboutMeCard} from '#/components/landing-page/about-me-card';
 import {CareerCard} from '#/components/landing-page/career-card';
 import {HighlightedProjectsCard} from '#/components/landing-page/highlighted-projects-card';
 import {ToolboxCard} from '#/components/landing-page/toolbox-card';
-import {WritingsAndVideosCard} from '#/components/landing-page/writings-and-videos-card';
+import {BlogsAndVideosCard} from '#/components/landing-page/blogs-and-videos-card';
 import {CV} from '#/components/landing-page/cv';
 
 
@@ -19,7 +19,7 @@ function LandingPage()
             <CareerCard/>
             <HighlightedProjectsCard/>
             <ToolboxCard/>
-            <WritingsAndVideosCard/>
+            <BlogsAndVideosCard/>
             <CV/>
         </main>
     )

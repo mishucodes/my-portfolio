@@ -1,14 +1,14 @@
-//Articles:
-import codeByCharlesPetzold_article from "../writings/code-by-charles-petzold.md?raw";
-import eloquentJavaScript_article from "../writings/eloquent-js-by-marijn-haverbeke.md?raw";
-import introductionToHTML_article from "../writings/introduction-to-html.md?raw";
+//Blogs:
+import codeByCharlesPetzold_blog from "../blogs/code-by-charles-petzold.md?raw";
+import eloquentJavaScript_blog from "../blogs/eloquent-js-by-marijn-haverbeke.md?raw";
+import introductionToHTML_blog from "../blogs/introduction-to-html.md?raw";
 //Cover Images:
-import grandesChroniquesDeFrance_image from "../images/cover-images-for-writings/grandes-chroniques-de-france.png";
-import codeByCharlesPetzold_image from "../images/cover-images-for-writings/code-charles-petzold.png";
-import eloquentJavaScriptByMarijnHaverbeke_image from "../images/cover-images-for-writings/eloquent-js-marijn-haverbeke.png";
+import grandesChroniquesDeFrance_image from "../images/blog-covers/grandes-chroniques-de-france.png";
+import codeByCharlesPetzold_image from "../images/blog-covers/code-charles-petzold.png";
+import eloquentJavaScriptByMarijnHaverbeke_image from "../images/blog-covers/eloquent-js-marijn-haverbeke.png";
 
 //Type:
-export type Writing =
+export type Blog =
     {
         title: string,
         slug: string,
@@ -19,13 +19,13 @@ export type Writing =
         cover: string,
         coverAltText: string
     };
-//All Writings:
-export const writings: Writing[] =
+//All Blogs:
+export const blogs: Blog[] =
 [
     {
         title: "Why Everyone should read “Code” by Charles Petzold",
         slug: "code-by-charles-petzold",
-        content: codeByCharlesPetzold_article,
+        content: codeByCharlesPetzold_blog,
         summary: "It's a book that introduces us to the human side of computers & code. Why we did bother inventing them in the first place.",
         date: new Date("2026-12-01"),
         category: "book reviews",
@@ -35,7 +35,7 @@ export const writings: Writing[] =
     {
         title: "“Eloquent JavaScript”: A Difficult Journey with a Happy Ending",
         slug: "eloquent-js-by-marijn-haverbeke",
-        content: eloquentJavaScript_article,
+        content: eloquentJavaScript_blog,
         summary: "A beginner's book that demands more than most. Why its slow, hard climb is exactly what makes it worth reading, and how to approach it.",
         date: new Date("2026-12-01"),
         category: "book reviews",
@@ -45,7 +45,7 @@ export const writings: Writing[] =
     {
         title: "Why HTML Was Such a Big Deal",
         slug: "introduction-to-html",
-        content: introductionToHTML_article,
+        content: introductionToHTML_blog,
         summary: "How an idea for linking research papers became the World Wide Web, and what that means for how we write HTML today.",
         date: new Date("2026-12-01"),
         category: "frontend blogs",

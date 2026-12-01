@@ -23,7 +23,7 @@ export function Header()
                 <Link to="/" className="text-xl">{fullName}</Link>
                 <div className="flex justify-center items-center gap-10">
                     <nav className="flex justify-center items-center gap-4">
-                        <Link to="/" className={cn(buttonVariants({variant: "outline"}), "text-sm flex justify-center items-center gap-2.5")}>
+                        <Link to="/blogs" className={cn(buttonVariants({variant: "outline"}), "text-sm flex justify-center items-center gap-2.5")}>
                             Blogs
                             <NotebookPen/>
                         </Link>

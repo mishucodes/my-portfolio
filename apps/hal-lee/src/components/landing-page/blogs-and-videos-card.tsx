@@ -1,23 +1,23 @@
 //Content:
 import {fullName} from "@my-portfolio/shared-data/about-me";
-import {writings} from "@my-portfolio/shared-data/my-writings";
+import {blogs} from "@my-portfolio/shared-data/blogs";
 import {youtubeChannel} from "@my-portfolio/shared-data/my-videos";
 //Components:
 import {NotebookPen} from "lucide-react";
 import {Book} from "./book/book";
 import {ContentsPage} from "./book/contents-page";
-import {WritingPage} from "./writings-and-videos/writing-page";
-import {WritingCoverPage} from "./writings-and-videos/writing-cover-page";
-import {VideosPage} from "./writings-and-videos/videos-page";
+import {BlogPage} from "./blogs-and-videos/blog-page";
+import {BlogCoverPage} from "./blogs-and-videos/blog-cover-page";
+import {VideosPage} from "./blogs-and-videos/videos-page";
 
-//Writings & Videos Card:
-export function WritingsAndVideosCard()
+//Blogs & Videos Card:
+export function BlogsAndVideosCard()
 {
-    const videosPageNumber = 2 + writings.length * 2;
+    const videosPageNumber = 2 + blogs.length * 2;
 
     return(
         <Book
-            title="Writing & videos"
+            title="Blogs & Videos"
             author={fullName}
             coverClassName="bg-linear-to-b from-sky-100 to-sky-300 text-sky-800 dark:from-sky-900 dark:to-sky-950 dark:text-sky-200"
             coverIllustration={<NotebookPen size={128} strokeWidth={2} absoluteStrokeWidth className="opacity-80"/>}
@@ -26,14 +26,14 @@ export function WritingsAndVideosCard()
                 <ContentsPage
                     goToPage={goToPage}
                     entries={[
-                        ...writings.map((writing, index) => ({title: writing.title, subtitle: writing.category, pageNumber: 2 + index * 2})),
+                        ...blogs.map((blog, index) => ({title: blog.title, subtitle: blog.category, pageNumber: 2 + index * 2})),
                         {title: youtubeChannel.name, subtitle: "YouTube videos", pageNumber: videosPageNumber},
                     ]}
                 />,
-                ...writings.flatMap((writing) =>
+                ...blogs.flatMap((blog) =>
                 [
-                    <WritingPage writing={writing}/>,
-                    <WritingCoverPage writing={writing}/>,
+                    <BlogPage blog={blog}/>,
+                    <BlogCoverPage blog={blog}/>,
                 ]),
                 <VideosPage/>,
             ]}
