@@ -1,5 +1,5 @@
 //Lib Functions:
-import {getBlog} from '#/lib/blogs';
+import {getBlogBySlug} from '#/lib/blogs';
 //Content:
 import {fullName} from '@my-portfolio/shared-data/about-me';
 //Router:
@@ -13,7 +13,7 @@ export const Route = createFileRoute('/blogs/$slug')(
         component: BlogPage,
         loader: ({params}) =>
         {
-            const blog = getBlog(params.slug);
+            const blog = getBlogBySlug(params.slug);
             if(blog === null) throw notFound();
             return blog;
         },
