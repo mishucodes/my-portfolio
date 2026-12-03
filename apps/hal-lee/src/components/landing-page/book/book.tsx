@@ -105,7 +105,7 @@ export function Book({title, author, coverClassName, coverIllustration, renderPa
                 <h2 id={`${id}-title`} className="sr-only">{title}</h2>
 
                 <div className="m-auto flex flex-col items-center gap-6 w-full">
-                    <div className="hidden md:block w-[min(90vw,60rem,calc((100dvh_-_10rem)_*_1.5))] aspect-3/2">
+                    <div className="hidden md:block w-[min(90vw,60rem,calc((100dvh-10rem)*1.5))] aspect-3/2">
                         <div
                             className="relative size-full perspective-distant transition-transform duration-700 motion-reduce:transition-none"
                             style={{transform: currentLeaf === 0 ? "translateX(-25%)" : "translateX(0)"}}
