@@ -8,7 +8,8 @@ import codeByCharlesPetzold_image from "../images/blog-covers/code-charles-petzo
 import eloquentJavaScriptByMarijnHaverbeke_image from "../images/blog-covers/eloquent-js-marijn-haverbeke.png";
 
 //Type:
-export type BlogCategories = "book reviews" | "frontend blogs" | "backend blogs" | "legal-tech blogs";
+export const blogCategories = ["book reviews", "frontend blogs", "backend blogs", "legal-tech blogs"] as const;
+export type BlogCategories = (typeof blogCategories)[number];
 export type Blog =
     {
         title: string,
