@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+    * { margin: 0; }
+    html, body { width: 100vw; height: 100vh; }
+    body { display: grid; place-items: center; background: transparent; }
+    .icon
+    {
+        --size: 180px;
+        --zoom: calc(var(--size) / 154);
+        position: relative;
+        width: var(--size);
+        height: var(--size);
+        overflow: hidden;
+        background: #f8f5ee;
+    }
+    .icon.round { border-radius: 50%; }
+    .icon img
+    {
+        position: absolute;
+        left: calc(var(--zoom) * -26);
+        top: calc(var(--zoom) * 0);
+        width: calc(var(--zoom) * 220);
+        height: calc(var(--zoom) * 220);
+    }
+</style>
+</head>
+<body>
+    <div class="icon"><img src="../../my-images/portrait-monochrome.png" alt=""></div>
+    <script>
+        const params = new URLSearchParams(location.search);
+        const icon = document.querySelector(".icon");
+        icon.style.setProperty("--size", `${params.get("size") ?? 180}px`);
+        if(params.get("shape") === "round") icon.classList.add("round");
+    </script>
+</body>
+</html>

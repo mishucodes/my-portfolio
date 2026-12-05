@@ -10,7 +10,8 @@
     "./types/blogs": "./types/blogs.ts",
     "./lib/blogs": "./lib/blogs.ts",
     "./schemas/blogs": "./schemas/blogs.ts",
-    "./my-videos": "./data/my-videos.ts"
+    "./my-videos": "./data/my-videos.ts",
+    "./site": "./data/site.ts"
   },
   "dependencies": {
     "zod": "^4.6.7"
