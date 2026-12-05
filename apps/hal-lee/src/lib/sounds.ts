@@ -48,7 +48,7 @@ export async function preloadSounds(): Promise<void>
     await Promise.allSettled(soundNames.map(loadBuffer));
 }
 
-export async function playSound(name: SoundName): Promise<void>
+export async function playSound(name: SoundName, volume = 1): Promise<void>
 {
     try
     {
@@ -57,7 +57,9 @@ export async function playSound(name: SoundName): Promise<void>
 
         const source = ctx.createBufferSource();
         source.buffer = await loadBuffer(name);
-        source.connect(ctx.destination);
+        const gain = ctx.createGain();
+        gain.gain.value = volume;
+        source.connect(gain).connect(ctx.destination);
         source.start();
     }
     catch
@@ -68,8 +70,8 @@ export async function playSound(name: SoundName): Promise<void>
 
 const pageTurnSounds: SoundName[] = ["pageTurn1", "pageTurn2", "pageTurn3"];
 
-export function playPageTurnSound(): Promise<void>
+export function playPageTurnSound(volume = 1): Promise<void>
 {
     const randomIndex = Math.floor(Math.random() * pageTurnSounds.length);
-    return playSound(pageTurnSounds[randomIndex]);
+    return playSound(pageTurnSounds[randomIndex], volume);
 }

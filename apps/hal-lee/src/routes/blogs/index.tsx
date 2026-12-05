@@ -15,6 +15,7 @@ export const Route = createFileRoute('/blogs/')(
 //Components:
 import {AllBlogsFilterHeader} from '#/components/all-blogs-page/all-blogs-header';
 import {BlogCard} from '#/components/all-blogs-page/blog-card';
+import {EmptyState} from '#/components/all-blogs-page/empty-state';
 import {ErrorState} from '#/components/all-blogs-page/error-state';
 import {PendingState} from '#/components/all-blogs-page/pending-state';
 
@@ -24,13 +25,17 @@ function RouteComponent()
 {
     const blogs = Route.useLoaderData();
     return (
-        <main className='flex flex-col gap-5'>
-            <AllBlogsFilterHeader/>
-            <section className='flex flex-col md:flex-row justify-center items-start gap-5'>
-                {
-                    blogs?.map(blog => <BlogCard key={blog.slug} blog={blog}/>)
-                }
-            </section>
+        <main className='flex flex-col items-center gap-10 p-5 sm:p-10'>
+            <AllBlogsFilterHeader resultCount={blogs.length}/>
+            {blogs.length === 0 ? <EmptyState/> : (
+                <ul aria-label='Blogs' className='w-full max-w-4xl flex flex-col gap-10'>
+                    {blogs.map(blog => (
+                        <li key={blog.slug}>
+                            <BlogCard blog={blog}/>
+                        </li>
+                    ))}
+                </ul>
+            )}
         </main>
     );
 }
