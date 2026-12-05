@@ -8,19 +8,7 @@ import codeByCharlesPetzold_image from "../images/blog-covers/code-charles-petzo
 import eloquentJavaScriptByMarijnHaverbeke_image from "../images/blog-covers/eloquent-js-marijn-haverbeke.png";
 
 //Types:
-export const blogCategories = ["book reviews", "frontend blogs", "backend blogs", "legal-tech blogs"] as const;
-export type BlogCategoriesUnion = (typeof blogCategories)[number];
-export type Blog =
-    {
-        title: string,
-        slug: string,
-        content: string,
-        summary: string,
-        date: Date,
-        category: BlogCategoriesUnion,
-        cover: string,
-        coverAltText: string
-    };
+import type {Blog} from "../types/blogs";
 //All Blogs:
 export const blogs: Blog[] =
 [

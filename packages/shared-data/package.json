@@ -7,7 +7,12 @@
     "./tech-stack": "./data/tech-stack.ts",
     "./career": "./data/career.ts",
     "./projects": "./data/projects.ts",
-    "./blogs": "./data/blogs.ts",
+    "./types/blogs": "./types/blogs.ts",
+    "./lib/blogs": "./lib/blogs.ts",
+    "./schemas/blogs": "./schemas/blogs.ts",
     "./my-videos": "./data/my-videos.ts"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
   }
 }
