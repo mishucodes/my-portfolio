@@ -3,6 +3,8 @@ import {HeadContent, Scripts, createRootRoute} from '@tanstack/react-router';
 import {TanStackRouterDevtoolsPanel} from '@tanstack/react-router-devtools';
 import {TanStackDevtools} from '@tanstack/react-devtools';
 import appCss from '../styles.css?url';
+//SEO:
+import {appleTouchIcon, faviconPng, siteLocale, siteName, twitterHandle} from '@my-portfolio/shared-data/site';
 //Components:
 import {ThemeProvider} from '#/components/ui/theme/theme-provider';
 import {Header} from '#/components/header';
@@ -17,9 +19,21 @@ export const Route = createRootRoute(
                     [
                         {charSet: 'utf-8'},
                         {name: 'viewport', content: 'width=device-width, initial-scale=1'},
-                        {title: 'TanStack Start Starter'}
+                        {title: siteName},
+                        {name: 'author', content: siteName},
+                        {name: 'theme-color', content: '#1f4a35'},
+                        {property: 'og:site_name', content: siteName},
+                        {property: 'og:locale', content: siteLocale},
+                        {name: 'twitter:card', content: 'summary_large_image'},
+                        {name: 'twitter:site', content: twitterHandle},
+                        {name: 'twitter:creator', content: twitterHandle},
                     ],
-                links: [{rel: 'stylesheet', href: appCss}]
+                links:
+                    [
+                        {rel: 'stylesheet', href: appCss},
+                        {rel: 'icon', href: faviconPng, sizes: '48x48', type: 'image/png'},
+                        {rel: 'apple-touch-icon', href: appleTouchIcon},
+                    ]
             }),
         shellComponent: RootDocument,
     });

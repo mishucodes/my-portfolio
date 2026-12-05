@@ -1,6 +1,9 @@
 //Lib functions:
 import {searchBlogsWithOptions} from '@my-portfolio/shared-data/lib/blogs';
 import {schemaToFilterBlogs} from '@my-portfolio/shared-data/schemas/blogs';
+//SEO:
+import {pageCopy} from '@my-portfolio/shared-data/site';
+import {pageSEO} from '#/lib/seo';
 //Router:
 import {createFileRoute} from '@tanstack/react-router';
 export const Route = createFileRoute('/blogs/')(
@@ -8,6 +11,7 @@ export const Route = createFileRoute('/blogs/')(
         validateSearch: schemaToFilterBlogs,
         loaderDeps: ({search: {topics_to_filter, search_keywords, date_sort_type}}) => ({topics_to_filter, search_keywords, date_sort_type}),
         loader: ({deps}) => searchBlogsWithOptions({...deps}),
+        head: () => pageSEO({...pageCopy.blogs, path: '/blogs'}),
         component: RouteComponent,
         pendingComponent: PendingState,
         errorComponent: ErrorState,

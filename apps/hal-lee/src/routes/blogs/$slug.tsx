@@ -2,6 +2,9 @@
 import {getBlogBySlug} from '@my-portfolio/shared-data/lib/blogs';
 //Content:
 import {fullName} from '@my-portfolio/shared-data/about-me';
+import {siteUrl} from '@my-portfolio/shared-data/site';
+//SEO:
+import {absoluteURL, jsonLDScript, pageSEO} from '#/lib/seo';
 //Router:
 import {createFileRoute, notFound} from '@tanstack/react-router';
 //Components:
@@ -21,10 +24,43 @@ export const Route = createFileRoute('/blogs/$slug')(
             if(blog === null) throw notFound();
             return blog;
         },
-        head: ({loaderData}) => (
-            {
-                meta: loaderData ? [{title: `${loaderData.title} | ${fullName}`}, {name: 'description', content: loaderData.summary}] : [],
-            }),
+        head: ({loaderData}) =>
+        {
+            if(loaderData === undefined) return {};
+            const path = `/blogs/${loaderData.slug}`;
+            const {meta, links} = pageSEO(
+                {
+                    title: `${loaderData.title} | ${fullName}`,
+                    description: loaderData.summary,
+                    path,
+                    image: {src: loaderData.cover, alt: loaderData.coverAltText},
+                    type: 'article',
+                });
+            return {
+                meta:
+                [
+                    ...meta,
+                    {property: 'article:published_time', content: loaderData.date.toISOString()},
+                    {property: 'article:author', content: fullName},
+                    {property: 'article:section', content: loaderData.category},
+                ],
+                links,
+                scripts:
+                [
+                    jsonLDScript(
+                        {
+                            '@context': 'https://schema.org',
+                            '@type': 'BlogPosting',
+                            headline: loaderData.title,
+                            description: loaderData.summary,
+                            image: absoluteURL(loaderData.cover),
+                            datePublished: loaderData.date.toISOString(),
+                            url: absoluteURL(path),
+                            author: {'@type': 'Person', name: fullName, url: siteUrl},
+                        }),
+                ],
+            };
+        },
     })
 
 
