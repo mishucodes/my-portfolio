@@ -1,4 +1,4 @@
-//Blogs:
+//Blog Markdowns:
 import codeByCharlesPetzold_blog from "../blogs/code-by-charles-petzold.md?raw";
 import eloquentJavaScript_blog from "../blogs/eloquent-js-by-marijn-haverbeke.md?raw";
 import introductionToHTML_blog from "../blogs/introduction-to-html.md?raw";
@@ -7,9 +7,9 @@ import grandesChroniquesDeFrance_image from "../images/blog-covers/grandes-chron
 import codeByCharlesPetzold_image from "../images/blog-covers/code-charles-petzold.png";
 import eloquentJavaScriptByMarijnHaverbeke_image from "../images/blog-covers/eloquent-js-marijn-haverbeke.png";
 
-//Type:
+//Types:
 export const blogCategories = ["book reviews", "frontend blogs", "backend blogs", "legal-tech blogs"] as const;
-export type BlogCategories = (typeof blogCategories)[number];
+export type BlogCategoriesUnion = (typeof blogCategories)[number];
 export type Blog =
     {
         title: string,
@@ -17,7 +17,7 @@ export type Blog =
         content: string,
         summary: string,
         date: Date,
-        category: BlogCategories,
+        category: BlogCategoriesUnion,
         cover: string,
         coverAltText: string
     };
