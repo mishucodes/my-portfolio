@@ -41,8 +41,8 @@ function RootDocument({ children }: {children: React.ReactNode})
                         <Header/>
                         <CuttingMat>{children}</CuttingMat>
                     </div>
-                <TanStackDevtools config={{position: 'bottom-right'}} plugins={[{name: 'Tanstack Router', render: <TanStackRouterDevtoolsPanel />}]}/>
-                <Scripts />
+                    <TanStackDevtools config={{position: 'bottom-right'}} plugins={[{name: 'Tanstack Router', render: <TanStackRouterDevtoolsPanel />}]}/>
+                    <Scripts />
                 </ThemeProvider>
             </body>
         </html>
