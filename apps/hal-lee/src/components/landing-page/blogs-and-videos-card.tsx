@@ -1,6 +1,6 @@
 //Content:
 import {fullName} from "@my-portfolio/shared-data/about-me";
-import {blogs} from "@my-portfolio/shared-data/blogs";
+import {searchBlogsWithOptions} from "@my-portfolio/shared-data/lib/blogs";
 import {youtubeChannel} from "@my-portfolio/shared-data/my-videos";
 //Components:
 import {NotebookPen} from "lucide-react";
@@ -13,6 +13,7 @@ import {VideosPage} from "./blogs-and-videos/videos-page";
 //Blogs & Videos Card:
 export function BlogsAndVideosCard()
 {
+    const blogs = searchBlogsWithOptions({topics_to_filter: [], search_keywords: "", date_sort_type: "asc"});
     const videosPageNumber = 2 + blogs.length * 2;
 
     return(

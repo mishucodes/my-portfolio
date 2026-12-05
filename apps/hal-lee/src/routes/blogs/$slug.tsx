@@ -1,5 +1,5 @@
 //Lib Functions:
-import {getBlogBySlug} from '#/lib/blogs';
+import {getBlogBySlug} from '@my-portfolio/shared-data/lib/blogs';
 //Content:
 import {fullName} from '@my-portfolio/shared-data/about-me';
 //Router:

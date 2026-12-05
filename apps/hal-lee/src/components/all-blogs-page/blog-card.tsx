@@ -1,4 +1,4 @@
-import type { Blog } from "@my-portfolio/shared-data/blogs";
+import type {Blog} from "@my-portfolio/shared-data/types/blogs";
 import {Link} from "@tanstack/react-router";
 
 export function BlogCard({blog}: {blog: Blog})

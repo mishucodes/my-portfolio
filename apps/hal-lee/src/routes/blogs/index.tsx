@@ -1,18 +1,13 @@
-import {z} from "zod";
 //Lib functions:
-import {searchBlogsWithOptions} from '#/lib/blogs';
+import {searchBlogsWithOptions} from '@my-portfolio/shared-data/lib/blogs';
+import {schemaToFilterBlogs} from '@my-portfolio/shared-data/schemas/blogs';
 //Router:
 import {createFileRoute} from '@tanstack/react-router';
 export const Route = createFileRoute('/blogs/')(
     {
-        validateSearch: z.object(
-            {
-                topicsToFilter: z.array(z.enum(blogCategories)).default([]),
-                searchKeywords: z.string().default(""),
-                dateSortType: z.enum(["asc", "des"]).default("asc")
-            }),
-        loaderDeps: ({search: {topicsToFilter, searchKeywords, dateSortType}}) => ({topicsToFilter, searchKeywords, dateSortType}),
-        loader: ({deps: {topicsToFilter, searchKeywords, dateSortType}}) => searchBlogsWithOptions({topicsToFilter, searchKeywords, dateSortType}),
+        validateSearch: schemaToFilterBlogs,
+        loaderDeps: ({search: {topics_to_filter, search_keywords, date_sort_type}}) => ({topics_to_filter, search_keywords, date_sort_type}),
+        loader: ({deps}) => searchBlogsWithOptions({...deps}),
         component: RouteComponent,
         pendingComponent: PendingState,
         errorComponent: ErrorState,
@@ -22,7 +17,6 @@ import {AllBlogsFilterHeader} from '#/components/all-blogs-page/all-blogs-header
 import {BlogCard} from '#/components/all-blogs-page/blog-card';
 import {ErrorState} from '#/components/all-blogs-page/error-state';
 import {PendingState} from '#/components/all-blogs-page/pending-state';
-import { blogCategories } from "@my-portfolio/shared-data/blogs";
 
 
 //All Blogs Page:

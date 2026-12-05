@@ -1,5 +1,5 @@
 //Content:
-import {blogCategories} from "@my-portfolio/shared-data/blogs";
+import {blogCategories} from "@my-portfolio/shared-data/types/blogs";
 //Components:
 import {Link} from "@tanstack/react-router";
 import {Input} from "@/components/ui/input"
