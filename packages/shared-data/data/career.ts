@@ -1,4 +1,4 @@
-export const careerSummary = "Law graduate, self-taught developer, freelancing since 2026.";
+export const careerSummary = "How five years of reading the law turned into writing software.";
 
 export type CareerStep =
     {
@@ -11,44 +11,38 @@ export const careerSteps: CareerStep[] =
 [
     {
         period: "2020",
-        title: "Law school",
-        description: "I start law school.",
-        status: "past",
-    },
-    {
-        period: "2022",
-        title: "ChatGPT arrives",
-        description: "Humanity passes the Turing test almost overnight.",
+        title: "Reading the fine print",
+        description: "Law school. Five years of statutes, contracts and judgments teach me to read slowly and argue precisely.",
         status: "past",
     },
     {
         period: "2023",
-        title: "Hooked",
-        description: "Awe-struck, I get into computers, automation, programming and AI. I read Automate This by Christopher Steiner and CODE by Charles Petzold.",
+        title: "The machine talks back",
+        description: "ChatGPT makes computers feel almost human. I need to know how they work, so I read CODE by Charles Petzold.",
         status: "past",
     },
     {
         period: "2024",
-        title: "First program",
-        description: "I start programming in C, the simplest and most primitive language I could find, with K. N. King's C Programming (2nd ed.).",
+        title: "Down to the metal",
+        description: "Tech is in a wave of layoffs. I start anyway, with C, to understand the machine before building on it. Then JavaScript, and my own language, Teddy.",
         status: "past",
     },
     {
         period: "2025",
-        title: "Web dev & law degree",
-        description: "I start learning web development, and graduate from law school in May.",
+        title: "Choosing code",
+        description: "Law degree in hand, I pick code over a legal career and go all in on the web.",
         status: "past",
     },
     {
-        period: "2025-now",
-        title: "Learning, building, freelancing",
-        description: "Learning and building since May 2025. Freelancing since June 2026.",
+        period: "2026",
+        title: "Shipping for real",
+        description: "Freelancing for clients since June, and building HelpMePractice, an exam platform covering 21 exams.",
         status: "present",
     },
     {
-        period: "2027",
-        title: "Next",
-        description: "Grow from frontend to full-stack, then AI, and maybe legal-tech.",
+        period: "Next",
+        title: "Where law meets code",
+        description: "Deeper into backend and AI engineering, aimed at legal-tech.",
         status: "future",
     },
 ];
