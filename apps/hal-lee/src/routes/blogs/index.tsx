@@ -1,10 +1,18 @@
+import {z} from "zod";
 //Lib functions:
 import {searchBlogsWithOptions} from '#/lib/blogs';
 //Router:
 import {createFileRoute} from '@tanstack/react-router';
 export const Route = createFileRoute('/blogs/')(
     {
-        loader: () => searchBlogsWithOptions({topicsToFilter: [], searchKeywords: "", dateSortType: "asc"}),
+        validateSearch: z.object(
+            {
+                topicsToFilter: z.array(z.enum(blogCategories)).default([]),
+                searchKeywords: z.string().default(""),
+                dateSortType: z.enum(["asc", "des"]).default("asc")
+            }),
+        loaderDeps: ({search: {topicsToFilter, searchKeywords, dateSortType}}) => ({topicsToFilter, searchKeywords, dateSortType}),
+        loader: ({deps: {topicsToFilter, searchKeywords, dateSortType}}) => searchBlogsWithOptions({topicsToFilter, searchKeywords, dateSortType}),
         component: RouteComponent,
         pendingComponent: PendingState,
         errorComponent: ErrorState,
@@ -14,6 +22,7 @@ import {AllBlogsFilterHeader} from '#/components/all-blogs-page/all-blogs-header
 import {BlogCard} from '#/components/all-blogs-page/blog-card';
 import {ErrorState} from '#/components/all-blogs-page/error-state';
 import {PendingState} from '#/components/all-blogs-page/pending-state';
+import { blogCategories } from "@my-portfolio/shared-data/blogs";
 
 
 //All Blogs Page:
