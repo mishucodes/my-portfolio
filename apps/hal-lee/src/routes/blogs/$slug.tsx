@@ -7,10 +7,14 @@ import {createFileRoute, notFound} from '@tanstack/react-router';
 //Components:
 import {BlogHeader} from '#/components/blog-page/blog-header';
 import {BlogContent} from '#/components/blog-page/blog-content';
+import {PendingState} from '#/components/blog-page/pending-state';
+import {ErrorState} from '#/components/blog-page/error-state';
 
 export const Route = createFileRoute('/blogs/$slug')(
     {
         component: BlogPage,
+        pendingComponent: PendingState,
+        errorComponent: ErrorState,
         loader: ({params}) =>
         {
             const blog = getBlogBySlug(params.slug);
