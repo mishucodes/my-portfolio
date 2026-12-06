@@ -3,15 +3,15 @@
   "type": "module",
   "private": true,
   "exports": {
-    "./about-me": "./data/about-me.ts",
-    "./tech-stack": "./data/tech-stack.ts",
-    "./career": "./data/career.ts",
-    "./projects": "./data/projects.ts",
+    "./data/about-me": "./data/about-me.ts",
+    "./data/tech-stack": "./data/tech-stack.ts",
+    "./data/career": "./data/career.ts",
+    "./data/projects": "./data/projects.ts",
     "./types/blogs": "./types/blogs.ts",
     "./lib/blogs": "./lib/blogs.ts",
     "./schemas/blogs": "./schemas/blogs.ts",
-    "./my-videos": "./data/my-videos.ts",
-    "./site": "./data/site.ts"
+    "./data/my-videos": "./data/my-videos.ts",
+    "./data/site": "./data/site.ts"
   },
   "dependencies": {
     "zod": "^4.6.7"

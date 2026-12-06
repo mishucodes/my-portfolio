@@ -4,7 +4,7 @@ import {TanStackRouterDevtoolsPanel} from '@tanstack/react-router-devtools';
 import {TanStackDevtools} from '@tanstack/react-devtools';
 import appCss from '../styles.css?url';
 //SEO:
-import {appleTouchIcon, faviconPng, siteLocale, siteName, twitterHandle} from '@my-portfolio/shared-data/site';
+import {appleTouchIcon, faviconPng, siteLocale, siteName, twitterHandle} from '@my-portfolio/shared-data/data/site';
 //Components:
 import {ThemeProvider} from '#/components/ui/theme/theme-provider';
 import {Header} from '#/components/header';

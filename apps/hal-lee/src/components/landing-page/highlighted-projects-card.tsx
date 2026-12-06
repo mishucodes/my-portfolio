@@ -1,6 +1,6 @@
 //Content:
-import {fullName} from "@my-portfolio/shared-data/about-me";
-import {projects} from "@my-portfolio/shared-data/projects";
+import {fullName} from "@my-portfolio/shared-data/data/about-me";
+import {projects} from "@my-portfolio/shared-data/data/projects";
 //Components:
 import {Layers} from "lucide-react";
 import {Book} from "./book/book";

@@ -1,7 +1,7 @@
 //Dependencies:
 import {cn} from "cn";
 //Content:
-import {cvFile, fullName, roleTitles} from "@my-portfolio/shared-data/about-me";
+import {cvFile, fullName, roleTitles} from "@my-portfolio/shared-data/data/about-me";
 //Components:
 import {Download, Paperclip} from "lucide-react";
 import {buttonVariants} from "#/components/ui/button";

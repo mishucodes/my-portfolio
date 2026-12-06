@@ -1,5 +1,5 @@
 //Content:
-import {fullName, groupedLinks, roleTitles} from "@my-portfolio/shared-data/about-me";
+import {fullName, groupedLinks, roleTitles} from "@my-portfolio/shared-data/data/about-me";
 import { ModeToggle } from "./ui/theme/mode-toggle";
 
 //Component:

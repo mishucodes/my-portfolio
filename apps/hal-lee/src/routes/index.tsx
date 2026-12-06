@@ -28,8 +28,8 @@ export const Route = createFileRoute('/')(
     });
 import {createFileRoute} from '@tanstack/react-router';
 //SEO:
-import {pageCopy, siteUrl} from '@my-portfolio/shared-data/site';
-import {fullName, githubProfileLink, linkedinProfileLink, monochromePortrait, roleTitles, shortDescription, twitterProfileLink, youtubeChannelLink} from '@my-portfolio/shared-data/about-me';
+import {pageCopy, siteUrl} from '@my-portfolio/shared-data/data/site';
+import {fullName, githubProfileLink, linkedinProfileLink, monochromePortrait, roleTitles, shortDescription, twitterProfileLink, youtubeChannelLink} from '@my-portfolio/shared-data/data/about-me';
 import {absoluteURL, jsonLDScript, pageSEO} from '#/lib/seo';
 //Components:
 import {AboutMeCard} from '#/components/landing-page/about-me-card';

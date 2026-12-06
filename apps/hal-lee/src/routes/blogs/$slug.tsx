@@ -1,8 +1,8 @@
 //Lib Functions:
 import {getBlogBySlug} from '@my-portfolio/shared-data/lib/blogs';
 //Content:
-import {fullName} from '@my-portfolio/shared-data/about-me';
-import {siteUrl} from '@my-portfolio/shared-data/site';
+import {fullName} from '@my-portfolio/shared-data/data/about-me';
+import {siteUrl} from '@my-portfolio/shared-data/data/site';
 //SEO:
 import {absoluteURL, jsonLDScript, pageSEO} from '#/lib/seo';
 //Router:

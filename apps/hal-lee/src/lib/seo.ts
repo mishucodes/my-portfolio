@@ -1,5 +1,5 @@
 import type {ComponentProps} from "react";
-import {ogImage, siteUrl} from "@my-portfolio/shared-data/site";
+import {ogImage, siteUrl} from "@my-portfolio/shared-data/data/site";
 
 type PageSEO =
 {

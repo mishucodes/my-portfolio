@@ -1,4 +1,4 @@
-import type {Project} from "@my-portfolio/shared-data/projects";
+import type {Project} from "@my-portfolio/shared-data/data/projects";
 
 export function ProjectPage({project}: {project: Project})
 {

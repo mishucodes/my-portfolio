@@ -2,7 +2,7 @@
 import {searchBlogsWithOptions} from '@my-portfolio/shared-data/lib/blogs';
 import {schemaToFilterBlogs} from '@my-portfolio/shared-data/schemas/blogs';
 //SEO:
-import {pageCopy} from '@my-portfolio/shared-data/site';
+import {pageCopy} from '@my-portfolio/shared-data/data/site';
 import {pageSEO} from '#/lib/seo';
 //Router:
 import {createFileRoute} from '@tanstack/react-router';
