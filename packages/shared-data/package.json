@@ -1,7 +1,7 @@
 {
   "name": "@my-portfolio/shared-data",
   "type": "module",
-  "private": "true",
+  "private": true,
   "exports": {
     "./about-me": "./data/about-me.ts",
     "./tech-stack": "./data/tech-stack.ts",
