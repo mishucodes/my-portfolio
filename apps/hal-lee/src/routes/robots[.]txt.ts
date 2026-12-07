@@ -15,4 +15,4 @@ export const Route = createFileRoute('/robots.txt')(
             },
     });
 //Lib functions:
-import {absoluteURL} from '#/lib/seo';
+import {absoluteURL} from '@my-portfolio/shared-data/lib/seo';

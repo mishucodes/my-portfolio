@@ -30,7 +30,7 @@ import {createFileRoute} from '@tanstack/react-router';
 //SEO:
 import {pageCopy, siteUrl} from '@my-portfolio/shared-data/data/site';
 import {fullName, githubProfileLink, linkedinProfileLink, monochromePortrait, roleTitles, shortDescription, twitterProfileLink, youtubeChannelLink} from '@my-portfolio/shared-data/data/about-me';
-import {absoluteURL, jsonLDScript, pageSEO} from '#/lib/seo';
+import {absoluteURL, jsonLDScript, pageSEO} from '@my-portfolio/shared-data/lib/seo';
 //Components:
 import {AboutMeCard} from '#/components/landing-page/about-me-card';
 import {CareerCard} from '#/components/landing-page/career-card';

@@ -9,11 +9,15 @@
     "./data/projects": "./data/projects.ts",
     "./types/blogs": "./types/blogs.ts",
     "./lib/blogs": "./lib/blogs.ts",
+    "./lib/seo": "./lib/seo.ts",
     "./schemas/blogs": "./schemas/blogs.ts",
     "./data/my-videos": "./data/my-videos.ts",
     "./data/site": "./data/site.ts"
   },
   "dependencies": {
     "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3"
   }
 }

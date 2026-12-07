@@ -4,7 +4,7 @@ import {getBlogBySlug} from '@my-portfolio/shared-data/lib/blogs';
 import {fullName} from '@my-portfolio/shared-data/data/about-me';
 import {siteUrl} from '@my-portfolio/shared-data/data/site';
 //SEO:
-import {absoluteURL, jsonLDScript, pageSEO} from '#/lib/seo';
+import {absoluteURL, jsonLDScript, pageSEO} from '@my-portfolio/shared-data/lib/seo';
 //Router:
 import {createFileRoute, notFound} from '@tanstack/react-router';
 //Components:
