@@ -5,14 +5,14 @@ export const techStack =
     {label: "Backend & Data", value: "TanStack Start, Node.js, PostgreSQL, Drizzle ORM, Zod"},
     {label: "Content", value: "TanStack Markdown, TanStack Highlight"},
     {label: "Practices", value: "Accessibility, Performance, Technical SEO"},
-    {label: "Tooling", value: "Git, GitHub, PNPM, Turborepo"},
+    {label: "Tooling", value: "Git, GitHub"},
 ];
 
 export const currentlyLearning =
 [
-    {label: "Core", value: "PNPM Workspaces & Turborepo"},
+    {label: "Core", value: "Monorepos (PNPM Workspaces & Turborepo)"},
     {label: "Backend", value: "Express.js & REST API design"},
-    {label: "Networking", value: "Computer Networking Fundamentals"},
+    {label: "AI", value: "AI Engineering"},
 ];
 
 export const wantToExplore =
