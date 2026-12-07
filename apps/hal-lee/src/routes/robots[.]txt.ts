@@ -6,13 +6,9 @@ export const Route = createFileRoute('/robots.txt')(
             {
                 handlers:
                     {
-                        GET: () =>
-                            {
-                                const text = `User-agent: *\nAllow: /\n\nSitemap: ${absoluteURL('/sitemap.xml')}\n`;
-                                return new Response(text, {headers: {'Content-Type': 'text/plain; charset=utf-8'}});
-                            },
+                        GET: () => new Response(robotsFile(), {headers: {'Content-Type': 'text/plain; charset=utf-8'}}),
                     },
             },
     });
 //Lib functions:
-import {absoluteURL} from '@my-portfolio/shared-data/lib/seo';
+import {robotsFile} from '@my-portfolio/shared-data/lib/seo';
