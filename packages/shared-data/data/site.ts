@@ -22,9 +22,9 @@ export const pageCopy =
 };
 
 //Brand Images:
-export {default as faviconPng} from "../images/brand/favicon-48.png";
-export {default as appleTouchIcon} from "../images/brand/apple-touch-icon.png";
-import ogImageSrc from "../images/brand/og-image.png";
+export {default as faviconPng} from "../images/seo/favicon-48.png";
+export {default as appleTouchIcon} from "../images/seo/apple-touch-icon.png";
+import ogImageSrc from "../images/seo/og-image.png";
 export const ogImage =
 {
     src: ogImageSrc,
