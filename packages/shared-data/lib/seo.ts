@@ -1,4 +1,5 @@
 import type {ComponentProps} from "react";
+import type {Blog} from "../types/blogs";
 import {ogImage, siteUrl} from "../data/site";
 import {basedIn, fullName, githubProfileLink, linkedinProfileLink, monochromePortrait, roleTitles, shortDescription, twitterProfileLink, youtubeChannelLink} from "../data/about-me";
 
@@ -73,3 +74,17 @@ export const personJSONLD =
     address: {"@type": "PostalAddress", addressLocality: basedIn.city, addressCountry: basedIn.countryCode},
     sameAs: [githubProfileLink, linkedinProfileLink, twitterProfileLink, youtubeChannelLink],
 };
+
+export function blogPostingJSONLD(blog: Blog, path: string): Record<string, unknown>
+{
+    return {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        headline: blog.title,
+        description: blog.summary,
+        image: absoluteURL(blog.cover),
+        datePublished: blog.date.toISOString(),
+        url: absoluteURL(path),
+        author: {"@type": "Person", name: fullName, url: siteUrl},
+    };
+}

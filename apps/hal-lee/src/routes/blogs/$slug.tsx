@@ -2,9 +2,8 @@
 import {getBlogBySlug} from '@my-portfolio/shared-data/lib/blogs';
 //Content:
 import {fullName} from '@my-portfolio/shared-data/data/about-me';
-import {siteUrl} from '@my-portfolio/shared-data/data/site';
 //SEO:
-import {absoluteURL, jsonLDScript, pageSEO} from '@my-portfolio/shared-data/lib/seo';
+import {blogPostingJSONLD, jsonLDScript, pageSEO} from '@my-portfolio/shared-data/lib/seo';
 //Router:
 import {createFileRoute, notFound} from '@tanstack/react-router';
 //Components:
@@ -45,20 +44,7 @@ export const Route = createFileRoute('/blogs/$slug')(
                     {property: 'article:section', content: loaderData.category},
                 ],
                 links,
-                scripts:
-                [
-                    jsonLDScript(
-                        {
-                            '@context': 'https://schema.org',
-                            '@type': 'BlogPosting',
-                            headline: loaderData.title,
-                            description: loaderData.summary,
-                            image: absoluteURL(loaderData.cover),
-                            datePublished: loaderData.date.toISOString(),
-                            url: absoluteURL(path),
-                            author: {'@type': 'Person', name: fullName, url: siteUrl},
-                        }),
-                ],
+                scripts: [jsonLDScript(blogPostingJSONLD(loaderData, path))],
             };
         },
     })
