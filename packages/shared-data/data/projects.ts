@@ -41,7 +41,7 @@ export const projects: Project[] =
             stack: ["TanStack Start", "React", "TypeScript", "TanStack Form", "PostgreSQL", "Drizzle ORM", "Zod", "Tailwind CSS", "KaTeX"],
             highlights:
             [
-                "21 exams, each with its own timer and negative marking, so practice feels like the real paper",
+                "250+ past papers across 15 exams, each exam with its own timer and negative marking, so practice feels like the real paper",
                 "A results page for every attempt",
                 "Maths renders properly with KaTeX, which matters for JEE and CAT papers",
                 "Students can report a wrong question or request a new exam, stored in PostgreSQL through Drizzle",
@@ -58,7 +58,7 @@ export const projects: Project[] =
             bgcDark: "dark:bg-orange-200/50",
             screenshot: teddyScreenshot,
             category: "personal",
-            year: "2024 & 2026",
+            year: "2025 & 2026",
             status: "live",
             role: "Solo: language design and playground",
             stack: ["TypeScript", "TanStack Start", "React", "Web Workers", "Tailwind CSS"],
@@ -66,7 +66,7 @@ export const projects: Project[] =
             [
                 "Hand-written lexer, parser and transpiler that turn Teddy code into an AST, then into JavaScript",
                 "Code runs inside a Web Worker with a time limit, so an infinite loop can't freeze the page",
-                "Wrote the language in 2024 while learning JavaScript, then added TypeScript types and a playground in 2026",
+                "Wrote the language in 2025 while learning JavaScript, then added TypeScript types and a playground in 2026",
             ],
             repoLink: "https://github.com/mishucodes/teddy",
         },

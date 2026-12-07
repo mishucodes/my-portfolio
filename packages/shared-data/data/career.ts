@@ -24,19 +24,19 @@ export const careerSteps: CareerStep[] =
     {
         period: "2024",
         title: "Down to the metal",
-        description: "Tech is in a wave of layoffs. I start anyway, with C, to understand the machine before building on it. Then JavaScript, and my own language, Teddy.",
+        description: "Tech is in a wave of layoffs. I start anyway, with C, to understand the machine before building on it. Then JavaScript.",
         status: "past",
     },
     {
         period: "2025",
         title: "Choosing code",
-        description: "Law degree in hand, I pick code over a legal career and go all in on the web.",
+        description: "Law degree in hand, I pick code over a legal career, go all in on the web, and write my own language, Teddy.",
         status: "past",
     },
     {
         period: "2026",
         title: "Shipping for real",
-        description: "Freelancing for clients since June, and building HelpMePractice, an exam platform covering 21 exams.",
+        description: "Freelancing for clients since June, and building HelpMePractice, an exam platform covering 15 exams.",
         status: "present",
     },
     {
