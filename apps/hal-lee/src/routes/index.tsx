@@ -5,32 +5,13 @@ export const Route = createFileRoute('/')(
         head: () =>
         {
             const {meta, links} = pageSEO({...pageCopy.home, path: '/'});
-            return {
-                meta,
-                links,
-                scripts:
-                [
-                    jsonLDScript(
-                        {
-                            '@context': 'https://schema.org',
-                            '@type': 'Person',
-                            name: fullName,
-                            url: siteUrl,
-                            jobTitle: roleTitles[0],
-                            description: shortDescription,
-                            image: absoluteURL(monochromePortrait),
-                            address: {'@type': 'PostalAddress', addressLocality: 'Delhi', addressCountry: 'IN'},
-                            sameAs: [githubProfileLink, linkedinProfileLink, twitterProfileLink, youtubeChannelLink],
-                        }),
-                ],
-            };
+            return {meta, links, scripts: [jsonLDScript(personJSONLD)]};
         },
     });
 import {createFileRoute} from '@tanstack/react-router';
 //SEO:
-import {pageCopy, siteUrl} from '@my-portfolio/shared-data/data/site';
-import {fullName, githubProfileLink, linkedinProfileLink, monochromePortrait, roleTitles, shortDescription, twitterProfileLink, youtubeChannelLink} from '@my-portfolio/shared-data/data/about-me';
-import {absoluteURL, jsonLDScript, pageSEO} from '@my-portfolio/shared-data/lib/seo';
+import {pageCopy} from '@my-portfolio/shared-data/data/site';
+import {jsonLDScript, pageSEO, personJSONLD} from '@my-portfolio/shared-data/lib/seo';
 //Components:
 import {AboutMeCard} from '#/components/landing-page/about-me-card';
 import {CareerCard} from '#/components/landing-page/career-card';

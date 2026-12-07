@@ -1,5 +1,6 @@
 import type {ComponentProps} from "react";
 import {ogImage, siteUrl} from "../data/site";
+import {basedIn, fullName, githubProfileLink, linkedinProfileLink, monochromePortrait, roleTitles, shortDescription, twitterProfileLink, youtubeChannelLink} from "../data/about-me";
 
 type PageSEO =
 {
@@ -59,3 +60,16 @@ export function jsonLDScript(data: Record<string, unknown>): ComponentProps<"scr
 {
     return {type: "application/ld+json", children: JSON.stringify(data).replace(/</g, "\\u003c")};
 }
+
+export const personJSONLD =
+{
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: fullName,
+    url: siteUrl,
+    jobTitle: roleTitles[0],
+    description: shortDescription,
+    image: absoluteURL(monochromePortrait),
+    address: {"@type": "PostalAddress", addressLocality: basedIn.city, addressCountry: basedIn.countryCode},
+    sameAs: [githubProfileLink, linkedinProfileLink, twitterProfileLink, youtubeChannelLink],
+};

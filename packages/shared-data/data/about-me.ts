@@ -2,6 +2,7 @@
 export const fullName = "Manish Goyal";
 export const roleTitles = ["Full-stack engineer"];
 export const headline = "An engineer who reads the fine print.";
+export const basedIn = {city: "Delhi", countryCode: "IN"};
 export const shortDescription = "I'm a full-stack engineer who spent five years studying law. I build fast, accessible web apps, and I want to bring software and AI to the law.";
 export const availability = {isAvailable: true, message: "Open to full-time roles and internships"};
 export const aboutMyself = "I studied law, then fell for programming. I build web apps with TypeScript and React, and I'm learning the backend one project at a time. Law taught me to read closely and look for edge cases, and I bring both habits to code.";
