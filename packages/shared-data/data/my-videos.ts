@@ -2,7 +2,7 @@ import {youtubeChannelLink} from "./about-me";
 
 export const youtubeChannel =
 {
-    name: "Understanding Web Dev",
+    name: "Manish Goyal",
     link: youtubeChannelLink,
 };
 

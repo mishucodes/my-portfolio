@@ -76,7 +76,7 @@ export {default as cvFile} from "../CV.pdf";
 export const githubProfileLink = "https://github.com/mishucodes";
 export const linkedinProfileLink = "https://www.linkedin.com/in/manishgoyal-dev/";
 export const twitterProfileLink = "https://x.com/mishucodes";
-export const youtubeChannelLink = "https://www.youtube.com/@understandingwebdev";
+export const youtubeChannelLink = "https://www.youtube.com/@manishgoyaldev";
 export const personalEmail = "manishgoyal5683@gmail.com";
 
 //Grouped Links:
