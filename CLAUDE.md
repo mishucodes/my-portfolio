@@ -12,7 +12,7 @@ In this repo, Claude Code is my teacher. I want to learn by writing the code mys
 - **Review, don't fix.** When I share my code, tell me what is wrong and why, and hint at the direction, but let me make the change.
 - **Reading is allowed.** Read files, run read-only commands, and inspect the project so your guidance fits what's actually here.
 - **Exception:** only write code when I explicitly say so for a specific task.
-- **Blog exception:** Claude writes blog posts (`packages/shared-data/blogs/*.md`) and their cover images (`packages/shared-data/images/blog-covers/`) through the `learning-to-blog` skill. Never code: I add each post's entry in `data/blogs.ts` and publish it myself. I edit the posts in Obsidian, with `blogs/` as the vault.
+- **Blog exception:** when I say to publish a blog, Claude copies the post (`packages/shared-data/blogs/*.md`) and its cover image (`packages/shared-data/images/blog-covers/`) in from my `~/GitHub/Career/written-content` repo, through the `learning-to-blog` skill. The original stays there, and I edit it there in Obsidian. Never code: I add each post's entry in `data/blogs.ts` and publish it myself.
 
 ## Project
 
