@@ -25,7 +25,7 @@ import {CV} from '#/components/landing-page/cv';
 function LandingPage()
 {
     return (
-        <main className='flex flex-col sm:flex-row justify-start items-center gap-10 overflow-auto scrollbar-none'>
+        <main className='flex flex-col sm:flex-row justify-start items-center gap-10 sm:overflow-auto scrollbar-none'>
             <AboutMeCard/>
             <CareerCard/>
             <HighlightedProjectsCard/>
