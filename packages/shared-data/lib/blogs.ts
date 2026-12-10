@@ -1,4 +1,5 @@
-import type {Blog} from "../types/blogs";
+import {blogCategories} from "../types/blogs";
+import type {Blog, BlogCategoriesUnion} from "../types/blogs";
 import {blogs} from "../data/blogs";
 import type {SchemaToFilterBlogs} from "../schemas/blogs";
 
@@ -33,4 +34,11 @@ export function searchBlogsWithOptions({topics_to_filter, search_keywords, date_
     if(date_sort_type === "desc") blogsToReturn.sort((blogA, blogB) => blogA.date > blogB.date ? -1 : 1);
     
     return blogsToReturn;
+}
+
+
+//03. Get categories that have blogs:
+export function getBlogCategoriesInUse(): BlogCategoriesUnion[]
+{
+    return blogCategories.filter((category) => blogs.some((blog) => blog.category === category));
 }

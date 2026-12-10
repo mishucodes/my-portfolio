@@ -1,6 +1,6 @@
 //Content:
-import {blogCategories} from "@my-portfolio/shared-data/types/blogs";
 import type {BlogCategoriesUnion} from "@my-portfolio/shared-data/types/blogs";
+import {getBlogCategoriesInUse} from "@my-portfolio/shared-data/lib/blogs";
 import {schemaToFilterBlogs} from "@my-portfolio/shared-data/schemas/blogs";
 import type {SchemaToFilterBlogs} from "@my-portfolio/shared-data/schemas/blogs";
 //Dependencies:
@@ -12,6 +12,7 @@ import {Button} from "#/components/ui/button";
 import {PaperSlip} from "./paper-slip";
 
 const defaultFilters = schemaToFilterBlogs.parse({});
+const blogCategoriesInUse = getBlogCategoriesInUse();
 const sortOptions: {value: SchemaToFilterBlogs["date_sort_type"], label: string}[] =
 [
     {value: "asc", label: "Oldest first"},
@@ -88,7 +89,7 @@ export function AllBlogsFilterHeader({resultCount}: {resultCount: number})
                 <div role="group" aria-labelledby={`${id}-topics`} className="flex flex-col gap-2">
                     <h2 id={`${id}-topics`} className={labelClassName}>Topics</h2>
                     <div className="flex flex-wrap gap-1.5">
-                        {blogCategories.map((topic) => (
+                        {blogCategoriesInUse.map((topic) => (
                             <button
                                 key={topic}
                                 type="button"

@@ -1,4 +1,4 @@
-export const blogCategories = ["book reviews", "frontend blogs", "backend blogs", "legal-tech blogs"] as const;
+export const blogCategories = ["book reviews", "frontend blogs", "backend blogs", "legal-tech blogs", "ai engineering blogs"] as const;
 export type BlogCategoriesUnion = (typeof blogCategories)[number];
 export type Blog =
     {
