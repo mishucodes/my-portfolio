@@ -1,8 +1,8 @@
 ## Introduction:
 
-When I first decided to learn JavaScript, two books kept appearing everywhere: "Eloquent JavaScript" and "JavaScript: The Definitive Guide".
+When I first decided to learn JavaScript, two books kept appearing everywhere: *Eloquent JavaScript* and *JavaScript: The Definitive Guide*.
 
-The former felt more approachable. Lighter. More “beginner-friendly,” at least according to the internet.
+The first one felt more approachable. Lighter. More "beginner-friendly", at least according to the internet.
 
 So I picked up *Eloquent JavaScript* by Marijn Haverbeke.
 
@@ -12,102 +12,94 @@ What followed was a difficult journey, with a happy ending.
 
 ## First Impressions:
 
-At the beginning, things felt manageable. Since I had a bit of background in C, the early chapters were not particularly intimidating. Variables, control flow, basic structures. They made sense.
+At the beginning, things felt manageable. I had a bit of background in C, so the early chapters weren't particularly intimidating. Variables, control flow, basic structures. They made sense.
 
-But very quickly, something strange began to happen. The book started to feel ...difficult.
+But very quickly, something strange began to happen. The book started to feel... difficult.
 
-Not in an obvious way. Not the kind of difficulty where you can point to a concept and say, “this is too advanced". Instead, it was a quieter resistance. You read a chapter, and it feels heavier than expected. You understand parts of it, but not completely. Something doesn’t fully click.
+Not in an obvious way. Not the kind of difficulty where you can point at a concept and say, "this is too advanced". It was a quieter resistance. You read a chapter, and it feels heavier than it should. You understand parts of it, but not all of it. Something doesn't quite click.
 
 ---
 
 ## My Experience with this Book:
 
-This is where my relationship with the book became complicated.
+This is where my relationship with the book got complicated.
 
-On one hand, it is clearly written for beginners. It does not assume deep prior knowledge. On the other, it demands effort in a way that most beginner resources do not.
+On one hand, it is clearly written for beginners. It doesn't assume deep prior knowledge. On the other, it demands effort in a way most beginner resources never do.
 
-Sometimes the examples feel slightly more complex than they need to be. Sometimes the explanation feels just one step ahead of your current understanding.
+Sometimes the examples feel slightly more complex than they need to be. Sometimes the explanation feels just one step ahead of where your understanding is.
 
 But this is also where the book reveals its strength. It forces you to slow down.
 
-- You read a section once -> It's unclear.
-- Twice -> Slightly better.
-- Three times -> Still not quite there.
+- You read a section once -> it's unclear.
+- Twice -> slightly better.
+- Three times -> still not quite there.
 
-So you step away. You search, struggle, spend a few days understanding the idea elsewhere. YouTube, MDN, Reddit, etc. And then you return.
+So you step away. You search, you struggle, and you spend a few days understanding the idea somewhere else: YouTube, MDN, Reddit. And then you come back.
 
-And now finally! It makes sense.
+And finally, it makes sense!
 
-That moment, when the text that once felt dense now feels obvious, is where this book quietly rewards you.
+That moment, when a text that once felt dense now feels obvious, is where this book quietly rewards you.
 
 ---
 
-## The Beauty in Its Explanations:
+## The Beauty in its Explanations:
 
-Once you *do* understand that concept you've long been stuck with, you begin to notice something interesting:
+Once you *do* understand the concept you've been stuck on for days, you notice something interesting: the way the author explained it was actually quite elegant.
 
-The way it was explained by the author is actually quite elegant.
+Haverbeke has a way of framing ideas that stays with you. The one that never left me is how he describes functions. Not just as reusable code, but as a way of **defining new vocabulary** inside a program.
 
-Haverbeke has a way of framing ideas that stays with you. One example that never left me is how he describes functions. Not just as reusable code, but as a way of **defining new vocabulary** within a program.
-
-He explains this using an example of writing a recipe.
-
-He asks the reader which version is easier to follow:
+He explains it with a recipe, and asks the reader which version is easier to follow:
 
 1. "Put 1 cup of dried peas per person into a container. Add water until the peas are well covered. Leave the peas in water for at least 12 hours. Take the peas out of the water and put them in a cooking pan. Add 4 cups of water per person. Cover the pan and keep the peas simmering for two hours. Take half an onion per person. Cut it into pieces with a knife. Add it to the peas. Take a stalk of celery per person. Cut it into pieces with a knife. Add it to the peas. Take a carrot per person. Cut it into pieces. With a knife! Add it to the peas. Cook for 10 more minutes."
 2. "Per person: 1 cup dried split peas, half a chopped onion, a stalk of celery, and a carrot. Soak peas for 12 hours. Simmer for 2 hours in 4 cups of water (per person). Chop and add vegetables. Cook for 10 more minutes."
 
-Well, obviously the second one. The only catch is that you should know what "soak", "simmer", "chop", & "vegetables" mean. This is how the author introduces functions in this book.
+Obviously, the second one. The only catch is that you need to know what "soak", "simmer", "chop" and "vegetables" mean. Once those words exist, everything else gets shorter and clearer. That's what a function is: a new word you teach your program, so you never have to spell the whole thing out again.
 
-It's not the most beginner-friendly way, but once you get the metaphor, it's beautiful. It is a simple idea, but it changes how you think.
+It's not the most beginner-friendly way to introduce functions. But once you get the metaphor, it's beautiful. A simple idea that changes how you think.
 
-Programming stops feeling like writing instructions and starts feeling like building a coherent & manageable system.
+Programming stops feeling like writing a long list of instructions, and starts feeling like building a coherent, manageable system.
 
-These kinds of metaphors are scattered throughout the book. You may not appreciate them immediately, but once you do, they stick.
+Metaphors like this are scattered all through the book. You may not appreciate them right away, but once you do, they stick.
 
 ---
 
 ## The Exercises in this Book:
 
-The "Exercises" at the end of each chapter deserve a separate mention.
+The exercises at the end of each chapter deserve a separate mention.
 
-Caveat: They are not easy.
+A caveat first: they are not easy.
 
-They demand thought, patience, and often multiple attempts. At times, they can feel frustrating. But they are not difficult for the sake of it. They are designed to stretch your understanding.
+They demand thought, patience, and often several attempts. At times, they're frustrating. But they aren't difficult for the sake of it. They're designed to stretch your understanding.
 
-If you engage with them earnestly, they transform the book from something you read into something you *work through*.
+If you engage with them honestly, they turn the book from something you read into something you *work through*.
 
 ---
 
 ## A Gradual Climb:
 
-As the book progresses, it becomes increasingly demanding.
+As the book goes on, it gets steadily more demanding.
 
-Later chapters introduce deeper concepts: Objects, Prototypes, Asynchronous Programming, Canvas, & so on.
+The later chapters bring in deeper ideas: objects and prototypes, asynchronous programming, drawing on the canvas, and so on. The mental load rises with every chapter.
 
-The cognitive load rises steadily. This is not a book you casually finish.
-
-It is closer to a long journey. One that requires revisiting chapters, rereading sections, and occasionally stepping away before coming back again.
+This is not a book you casually finish. It's closer to a long journey: one that asks you to revisit chapters, reread sections, and sometimes step away for a while before coming back.
 
 ---
 
-## What This Book Gives You:
+## What this Book Gives You:
 
-*Eloquent JavaScript* does not aim to make you productive quickly. It does something far more valuable.
+*Eloquent JavaScript* doesn't try to make you productive quickly. It does something far more valuable.
 
-It gives you structure.
-
-It shows you:
+It gives you structure. It shows you:
 
 - What to learn.
 - In what order (roughly).
-- What “Understanding JavaScript” actually means.
+- What "understanding JavaScript" actually means.
 
 Over time, it becomes less of a book and more of a benchmark.
 
-If you can work through it - and I mean truly work through it - you begin to feel a certain confidence. Not because you memorised syntax, but because you’ve wrestled with the fundamentals.
+If you can work through it, and I mean truly work through it, you begin to feel a certain confidence. Not because you've memorised syntax, but because you've wrestled with the fundamentals and won.
 
-It even helps, in a quiet way, with something many beginners struggle with: the feeling that they don’t really belong.
+It even helps, quietly, with something many beginners struggle with: the feeling that they don't really belong here.
 
 ---
 
@@ -115,15 +107,13 @@ It even helps, in a quiet way, with something many beginners struggle with: the 
 
 This is not a one-time read.
 
-You will likely go through it multiple times (three, four, maybe more). And that is okay.
+You'll likely go through it several times (three, four, maybe more). And that's okay.
 
-The best way to treat this book is not as something to “finish quickly”, but as something to *keep with you*.
+The best way to treat this book isn't as something to "finish quickly", but as something to *keep with you*. Return to it. Revisit it. Let your understanding grow into it.
 
-Return to it. Revisit it. Let your understanding grow into it.
+There's a free online version, which makes it easy to come back to whenever you need.
 
-There is also a free online version, which makes it even easier to come back to it whenever you need.
-
-But I recommend getting a hard-copy. Make it yours. Scribble your doubts. Highlight what clicks & piques. Turn it into a conversation, not just a book.
+But I recommend getting a hard copy. Make it yours. Scribble your doubts in the margins. Highlight what clicks and what piques your curiosity. Turn it into a conversation, not just a book.
 
 ---
 
@@ -131,10 +121,10 @@ But I recommend getting a hard-copy. Make it yours. Scribble your doubts. Highli
 
 *Eloquent JavaScript* is not an easy book.
 
-But it is not inaccessible either.
+But it isn't inaccessible either.
 
-It sits in a rare space: challenging enough to push you, but grounded enough to guide you.
+It sits in a rare space: challenging enough to push you, and grounded enough to guide you.
 
-If you commit to it, patiently and honestly, it rewards you with something deeper than surface-level knowledge: a sense that you understand what you are doing.
+If you commit to it, patiently and honestly, it rewards you with something deeper than surface-level knowledge: the sense that you actually understand what you're doing.
 
-And that, in the long run, is far more valuable than speed.
+And that, in the long run, is worth far more than speed.
