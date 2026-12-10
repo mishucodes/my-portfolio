@@ -27,14 +27,14 @@ export function Header()
                             Blogs
                             <NotebookPen/>
                         </Link>
-                        <a href={githubProfileLink} target="__blank" referrerPolicy="no-referrer">
-                            <FaGithub className="h-7 w-7"/>
+                        <a href={githubProfileLink} target="_blank" referrerPolicy="no-referrer" aria-label="GitHub">
+                            <FaGithub className="h-7 w-7" aria-hidden="true"/>
                         </a>
-                        <a href={linkedinProfileLink} target="__blank" referrerPolicy="no-referrer">
-                            <FaLinkedin className="h-7 w-7"/>
+                        <a href={linkedinProfileLink} target="_blank" referrerPolicy="no-referrer" aria-label="LinkedIn">
+                            <FaLinkedin className="h-7 w-7" aria-hidden="true"/>
                         </a>
-                        <a href={twitterProfileLink} target="__blank" referrerPolicy="no-referrer">
-                            <FaTwitter className="h-7 w-7"/>
+                        <a href={twitterProfileLink} target="_blank" referrerPolicy="no-referrer" aria-label="X">
+                            <FaTwitter className="h-7 w-7" aria-hidden="true"/>
                         </a>
                     </nav>
                     <div className="hidden sm:block">
