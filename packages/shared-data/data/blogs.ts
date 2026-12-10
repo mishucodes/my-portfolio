@@ -2,10 +2,12 @@
 import codeByCharlesPetzold_blog from "../blogs/code-by-charles-petzold.md?raw";
 import eloquentJavaScript_blog from "../blogs/eloquent-js-by-marijn-haverbeke.md?raw";
 import introductionToHTML_blog from "../blogs/introduction-to-html.md?raw";
+import aiAsAPersonalBureaucrat_blog from "../blogs/ai-as-a-personal-bureaucrat.md?raw";
 //Cover Images:
 import grandesChroniquesDeFrance_image from "../images/blog-covers/grandes-chroniques-de-france.png";
 import codeByCharlesPetzold_image from "../images/blog-covers/code-charles-petzold.png";
 import eloquentJavaScriptByMarijnHaverbeke_image from "../images/blog-covers/eloquent-js-marijn-haverbeke.png";
+import theBullByPaulusPotter_image from "../images/blog-covers/the-bull-paulus-potter.png";
 
 //Types:
 import type {Blog} from "../types/blogs";
@@ -41,5 +43,15 @@ export const blogs: Blog[] =
         category: "frontend blogs",
         cover: grandesChroniquesDeFrance_image,
         coverAltText: "A late 14th-century French manuscript illumination from the Grandes Chroniques de France, depicting a philosophy or university class in Paris."
+    },
+    {
+        title: "AI as a Personal Bureaucrat",
+        slug: "ai-as-a-personal-bureaucrat",
+        content: aiAsAPersonalBureaucrat_blog,
+        summary: "Yuval Noah Harari warns that we are the cows of the future, governed by an AI bureaucracy we can't understand. Here's the other side of his idea: an AI bureaucrat that works for you.",
+        date: new Date("2026-12-10"),
+        category: "ai engineering blogs",
+        cover: theBullByPaulusPotter_image,
+        coverAltText: "The Bull, a 1647 painting by Paulus Potter: a young bull stands beside a resting cow, sheep and a farmer leaning on a tree, under a cloudy Dutch sky. Across the bottom, in bold white letters, it reads: We are NOT the cows of the future."
     },
 ];
