@@ -12,7 +12,7 @@ export const longBio =
 [
     "I'm Manish, an early-career engineer in Delhi. I build web apps with TypeScript, React and TanStack Start, and I've started putting PostgreSQL behind them.",
     "I came to code through law. Five years of reading statutes, contracts and judgments taught me to read slowly, write precisely and look for the clause that breaks everything. It turns out that is most of debugging.",
-    "In 2023, ChatGPT made me want to understand how computers think. I started with C, to learn the machine before building on it, then moved to the web. Since then I've written a programming language, built an exam platform covering 15 exams, and shipped sites for clients.",
+    "In 2023, ChatGPT made me want to understand how computers think. I started with books like Automate This, worked through C during law school, and went all in on the web after graduating. Since then I've written a programming language, built an exam platform covering 15 exams, and shipped sites for clients.",
     "I care about the things users feel but rarely notice: speed, accessibility, and interfaces that explain themselves. Next, I'm going deeper into backend and AI engineering, and I want to point all of it at legal-tech, where careful reading and careful code both matter.",
 ];
 
