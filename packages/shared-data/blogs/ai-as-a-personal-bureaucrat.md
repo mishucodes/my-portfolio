@@ -8,7 +8,7 @@ His point, in [his interview with Czech public television](https://www.ynetnews.
 
 My honest first reaction was: "I can see his point. I hope he's wrong. It sounds very 1984."
 
-To be honest, I couldn't really picture how it would actually play out. I couldn't come up with a single real example. Maybe I didn't want to, because it's scary. So I noted it down and moved on with life.
+To be honest, I could picture how it might play out. I just didn't want to, because it's scary. So I noted it down and moved on with life.
 
 Then, this week, I started working with AI in a new way. And somewhere along the way, it clicked:
 
