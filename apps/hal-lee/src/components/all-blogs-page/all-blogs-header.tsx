@@ -15,8 +15,8 @@ const defaultFilters = schemaToFilterBlogs.parse({});
 const blogCategoriesInUse = getBlogCategoriesInUse();
 const sortOptions: {value: SchemaToFilterBlogs["date_sort_type"], label: string}[] =
 [
-    {value: "asc", label: "Oldest first"},
     {value: "desc", label: "Newest first"},
+    {value: "asc", label: "Oldest first"},
 ];
 const labelClassName = "font-mono text-[10px] uppercase text-card-foreground/70";
 const pillClassName = "px-2 py-0.5 rounded-full border font-mono text-[10px] uppercase cursor-pointer transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-card-foreground";

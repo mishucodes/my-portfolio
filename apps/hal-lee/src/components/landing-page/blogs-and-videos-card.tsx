@@ -13,7 +13,7 @@ import {VideosPage} from "./blogs-and-videos/videos-page";
 //Blogs & Videos Card:
 export function BlogsAndVideosCard()
 {
-    const blogs = searchBlogsWithOptions({topics_to_filter: [], search_keywords: "", date_sort_type: "asc"});
+    const blogs = searchBlogsWithOptions({topics_to_filter: [], search_keywords: "", date_sort_type: "desc"});
     const videosPageNumber = 2 + blogs.length * 2;
 
     return(
