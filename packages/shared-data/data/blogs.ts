@@ -19,7 +19,7 @@ export const blogs: Blog[] =
         slug: "code-by-charles-petzold",
         content: codeByCharlesPetzold_blog,
         summary: "It's a book that introduces us to the human side of computers & code. Why we did bother inventing them in the first place.",
-        date: new Date("2026-12-10"),
+        date: new Date("2025-04-14"),
         category: "book reviews",
         cover: codeByCharlesPetzold_image,
         coverAltText: "Cover of Code, second edition, authored by Charles Petzold."
@@ -29,7 +29,7 @@ export const blogs: Blog[] =
         slug: "eloquent-js-by-marijn-haverbeke",
         content: eloquentJavaScript_blog,
         summary: "A beginner's book that demands more than most. Why its slow, hard climb is exactly what makes it worth reading, and how to approach it.",
-        date: new Date("2026-12-10"),
+        date: new Date("2026-01-19"),
         category: "book reviews",
         cover: eloquentJavaScriptByMarijnHaverbeke_image,
         coverAltText: "Cover of Eloquent JavaScript, third edition, authored by Marijn Haverbeke."
@@ -39,7 +39,7 @@ export const blogs: Blog[] =
         slug: "introduction-to-html",
         content: introductionToHTML_blog,
         summary: "How an idea for linking research papers became the World Wide Web, and what that means for how we write HTML today.",
-        date: new Date("2026-12-10"),
+        date: new Date("2026-07-13"),
         category: "frontend blogs",
         cover: grandesChroniquesDeFrance_image,
         coverAltText: "A late 14th-century French manuscript illumination from the Grandes Chroniques de France, depicting a philosophy or university class in Paris."
