@@ -70,7 +70,7 @@ export const personalFacts =
 export {default as monochromePortrait} from "../images/my-images/portrait-monochrome.png";
 
 //Documents:
-export {default as cvFile} from "../CV.pdf";
+export {default as cvFile} from "../documents/manish-goyal-cv.pdf";
 
 //Links:
 export const githubProfileLink = "https://github.com/mishucodes";
