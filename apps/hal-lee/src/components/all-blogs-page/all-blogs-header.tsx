@@ -77,7 +77,7 @@ export function AllBlogsFilterHeader({resultCount}: {resultCount: number})
                         type="search"
                         defaultValue={search_keywords}
                         placeholder="Title, topic or any word..."
-                        className="flex-1 min-w-0 h-9 bg-transparent border-b border-card-foreground/30 text-sm placeholder:text-card-foreground/50 outline-none focus-visible:border-card-foreground"
+                        className="flex-1 min-w-0 h-9 bg-transparent border-b border-card-foreground/30 text-base md:text-sm placeholder:text-card-foreground/50 outline-none focus-visible:border-card-foreground"
                     />
                     <Button type="submit" className="px-4">Search</Button>
                 </div>
