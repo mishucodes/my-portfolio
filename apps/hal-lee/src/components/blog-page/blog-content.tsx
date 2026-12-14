@@ -17,6 +17,11 @@ const components =
     a: (props) => <a {...props} className="underline underline-offset-2"/>,
     blockquote: (props) => <blockquote {...props} className="my-6 pl-4 border-l-2 border-card-foreground/30 italic"/>,
     code: (props) => <code {...props} className="px-1 py-0.5 rounded-sm bg-card-foreground/10 font-mono text-[0.9em]"/>,
+    table: (props) => <div role="region" aria-label="Table" tabIndex={0} className="my-6 overflow-x-auto focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"><table {...props} className="w-full border-collapse text-sm md:text-base"/></div>,
+    thead: (props) => <thead {...props} className="border-b-2 border-card-foreground/40"/>,
+    tr: (props) => <tr {...props} className="border-b border-dashed border-card-foreground/30 last:border-b-0"/>,
+    th: (props) => <th {...props} className="px-3 py-2 text-left align-bottom font-semibold"/>,
+    td: (props) => <td {...props} className="px-3 py-2 align-top"/>,
 } satisfies MarkdownComponents;
 
 //Blog Content:
