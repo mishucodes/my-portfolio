@@ -8,7 +8,7 @@ import {buttonVariants} from "./ui/button";
 import {Link} from "@tanstack/react-router";
 import {ModeToggle} from "./ui/theme/mode-toggle";
 import {CornerDot} from "./corner-dot";
-import {NotebookPen} from "lucide-react";
+import {BookOpenText} from "lucide-react";
 import {FaGithub, FaLinkedin, FaTwitter} from "react-icons/fa";
 
 
@@ -25,7 +25,7 @@ export function Header()
                     <nav className="flex justify-center items-center gap-4">
                         <Link to="/blogs" className={cn(buttonVariants({variant: "outline"}), "text-sm flex justify-center items-center gap-2.5")}>
                             Blogs
-                            <NotebookPen/>
+                            <BookOpenText/>
                         </Link>
                         <a href={githubProfileLink} target="_blank" referrerPolicy="no-referrer" aria-label="GitHub">
                             <FaGithub className="h-7 w-7" aria-hidden="true"/>
