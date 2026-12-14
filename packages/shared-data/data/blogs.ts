@@ -3,11 +3,13 @@ import codeByCharlesPetzold_blog from "../blogs/code-by-charles-petzold.md?raw";
 import eloquentJavaScript_blog from "../blogs/eloquent-js-by-marijn-haverbeke.md?raw";
 import introductionToHTML_blog from "../blogs/introduction-to-html.md?raw";
 import aiAsAPersonalBureaucrat_blog from "../blogs/ai-as-a-personal-bureaucrat.md?raw";
+import whatIsAiEngineering_blog from "../blogs/what-is-ai-engineering.md?raw";
 //Cover Images:
 import grandesChroniquesDeFrance_image from "../images/blog-covers/grandes-chroniques-de-france.png";
 import codeByCharlesPetzold_image from "../images/blog-covers/code-charles-petzold.png";
 import eloquentJavaScriptByMarijnHaverbeke_image from "../images/blog-covers/eloquent-js-marijn-haverbeke.png";
 import theBullByPaulusPotter_image from "../images/blog-covers/the-bull-paulus-potter.png";
+import theTowerOfBabelByBruegel_image from "../images/blog-covers/the-tower-of-babel-bruegel.png";
 
 //Types:
 import type {Blog} from "../types/blogs";
@@ -53,5 +55,15 @@ export const blogs: Blog[] =
         category: "ai engineering blogs",
         cover: theBullByPaulusPotter_image,
         coverAltText: "The Bull, a 1647 painting by Paulus Potter: a young bull stands beside a resting cow, sheep and a farmer leaning on a tree, under a cloudy Dutch sky. Across the bottom, in bold white letters, it reads: We are NOT the cows of the future."
+    },
+    {
+        title: "What is AI Engineering? From Spam Filters to Foundation Models",
+        slug: "what-is-ai-engineering",
+        content: whatIsAiEngineering_blog,
+        summary: "What AI engineering is, from spam filters to foundation models: tokens, self-supervision, prompting, RAG and fine-tuning, and what AI will and won't do.",
+        date: new Date("2026-12-14"),
+        category: "ai engineering blogs",
+        cover: theTowerOfBabelByBruegel_image,
+        coverAltText: "The Tower of Babel, a 1563 painting by Pieter Bruegel the Elder: a vast, half-built tower of stone arches rises above a crowded harbour town, with workers cutting stone and a king visiting in the foreground."
     },
 ];
