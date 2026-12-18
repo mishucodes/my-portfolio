@@ -1,5 +1,5 @@
 {
-  "name": "@my-portfolio/shared-data",
+  "name": "@my-portfolio/content",
   "type": "module",
   "private": true,
   "exports": {

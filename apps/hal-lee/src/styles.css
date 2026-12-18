@@ -7,7 +7,7 @@
 @import "@fontsource-variable/fira-code";
 
 @custom-variant dark (&:is(.dark *));
-@source "../../../packages/shared-data";
+@source "../../../packages/content";
 
 * {
   box-sizing: border-box;

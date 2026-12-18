@@ -1,9 +1,9 @@
 //Lib functions:
-import {searchBlogsWithOptions} from '@my-portfolio/shared-data/lib/blogs';
-import {schemaToFilterBlogs} from '@my-portfolio/shared-data/schemas/blogs';
+import {searchBlogsWithOptions} from '@my-portfolio/content/lib/blogs';
+import {schemaToFilterBlogs} from '@my-portfolio/content/schemas/blogs';
 //SEO:
-import {pageCopy} from '@my-portfolio/shared-data/data/site';
-import {pageSEO} from '@my-portfolio/shared-data/lib/seo';
+import {pageCopy} from '@my-portfolio/content/data/site';
+import {pageSEO} from '@my-portfolio/content/lib/seo';
 //Router:
 import {createFileRoute} from '@tanstack/react-router';
 export const Route = createFileRoute('/blogs/')(

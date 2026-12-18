@@ -8,11 +8,11 @@ Claude is part teacher, part pair. My learning effort goes to what I want to und
 
 ### Claude does it, commits and pushes, when I ask
 
-- **Content** in `packages/shared-data`: the bio, projects, links, and any other text or data.
+- **Content** in `packages/content`: the bio, projects, links, and any other text or data.
 - **Small front-end fixes**: typos, attributes, accessibility labels, CSS, styling, layout and animation, a small filter or sort.
-- **Blogs**, through the `learning-to-blog` skill, and only when I specifically ask to edit, publish or push that blog. Never change a blog on your own, not even to match a fix I asked for somewhere else (a LinkedIn post, say). The original stays in my `~/GitHub/Career/written-content` repo, where I edit it in Obsidian; Claude copies the post into `packages/shared-data/blogs/`, its cover into `packages/shared-data/images/blog-covers/`, and its entry (and imports) into `packages/shared-data/data/blogs.ts`.
+- **Blogs**, through the `learning-to-blog` skill, and only when I specifically ask to edit, publish or push that blog. Never change a blog on your own, not even to match a fix I asked for somewhere else (a LinkedIn post, say). The original stays in my `~/GitHub/Career/written-content` repo, where I edit it in Obsidian; Claude copies the post into `packages/content/blogs/`, its cover into `packages/content/images/blog-covers/`, and its entry (and imports) into `packages/content/data/blogs.ts`.
 
-For these: make the change, type-check and build, then commit and push only those files, never my own uncommitted work. No lesson needed; one line saying what it was is enough. Commit messages name the scope: `corrected <what> (shared-data)`, `fixed <what> (hal-lee)`, `published <slug> blog (shared-data)`, `updated <slug> blog (shared-data)`.
+For these: make the change, type-check and build, then commit and push only those files, never my own uncommitted work. No lesson needed; one line saying what it was is enough. Commit messages name the scope: `corrected <what> (content)`, `fixed <what> (hal-lee)`, `published <slug> blog (content)`, `updated <slug> blog (content)`.
 
 ### Claude teaches, I write
 
@@ -32,6 +32,6 @@ My personal portfolio, built several times in different visual styles. It's a Tu
 - `apps/<style-name>`: one app per style, named after the site or person it's inspired by
 - `apps/hal-lee`: the portfolio in the style inspired by Hal Lee
 - `apps/marijn-haverbeke`: the portfolio in the style of Marijn Haverbeke's site (marijnhaverbeke.nl)
-- `packages/shared-data`: the single source of content (projects, media, blogs and so on) that every style app reads from
+- `packages/content`: the single source of content (projects, media, blogs and so on) that every style app reads from
 
-Content belongs in `shared-data`, never inside a style app. Each app only handles how that content looks.
+Content belongs in `content`, never inside a style app. Each app only handles how that content looks.

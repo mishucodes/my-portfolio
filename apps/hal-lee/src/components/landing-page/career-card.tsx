@@ -1,5 +1,5 @@
 //Content:
-import {careerSteps, careerSummary} from "@my-portfolio/shared-data/data/career";
+import {careerSteps, careerSummary} from "@my-portfolio/content/data/career";
 
 //Career Card:
 export function CareerCard()

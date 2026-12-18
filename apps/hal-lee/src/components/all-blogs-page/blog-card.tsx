@@ -1,4 +1,4 @@
-import type {Blog} from "@my-portfolio/shared-data/types/blogs";
+import type {Blog} from "@my-portfolio/content/types/blogs";
 import {Link} from "@tanstack/react-router";
 import {formatMonthYear} from "#/components/landing-page/blogs-and-videos/format-date";
 

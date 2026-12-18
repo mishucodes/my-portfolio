@@ -1,5 +1,5 @@
 //Types:
-import type {Blog} from "@my-portfolio/shared-data/types/blogs";
+import type {Blog} from "@my-portfolio/content/types/blogs";
 //Components:
 import {Link} from "@tanstack/react-router";
 import {ArrowLeft} from "lucide-react";

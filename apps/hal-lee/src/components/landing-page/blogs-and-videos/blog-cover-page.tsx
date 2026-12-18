@@ -1,4 +1,4 @@
-import type {Blog} from "@my-portfolio/shared-data/types/blogs";
+import type {Blog} from "@my-portfolio/content/types/blogs";
 
 export function BlogCoverPage({blog}: {blog: Blog})
 {

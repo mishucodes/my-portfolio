@@ -30,7 +30,7 @@ export const Route = createFileRoute('/llms.txt')(
             },
     });
 //Lib functions:
-import {searchBlogsWithOptions} from '@my-portfolio/shared-data/lib/blogs';
-import {llmsFile} from '@my-portfolio/shared-data/lib/seo';
+import {searchBlogsWithOptions} from '@my-portfolio/content/lib/blogs';
+import {llmsFile} from '@my-portfolio/content/lib/seo';
 //Content:
-import {pageCopy} from '@my-portfolio/shared-data/data/site';
+import {pageCopy} from '@my-portfolio/content/data/site';

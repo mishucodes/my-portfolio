@@ -1,8 +1,8 @@
 //Content:
-import type {BlogCategoriesUnion} from "@my-portfolio/shared-data/types/blogs";
-import {getBlogCategoriesInUse} from "@my-portfolio/shared-data/lib/blogs";
-import {schemaToFilterBlogs} from "@my-portfolio/shared-data/schemas/blogs";
-import type {SchemaToFilterBlogs} from "@my-portfolio/shared-data/schemas/blogs";
+import type {BlogCategoriesUnion} from "@my-portfolio/content/types/blogs";
+import {getBlogCategoriesInUse} from "@my-portfolio/content/lib/blogs";
+import {schemaToFilterBlogs} from "@my-portfolio/content/schemas/blogs";
+import type {SchemaToFilterBlogs} from "@my-portfolio/content/schemas/blogs";
 //Dependencies:
 import {useId} from "react";
 import {cn} from "cn";

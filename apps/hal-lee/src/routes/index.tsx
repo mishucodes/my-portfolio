@@ -10,8 +10,8 @@ export const Route = createFileRoute('/')(
     });
 import {createFileRoute} from '@tanstack/react-router';
 //SEO:
-import {pageCopy} from '@my-portfolio/shared-data/data/site';
-import {jsonLDScript, pageSEO, personJSONLD} from '@my-portfolio/shared-data/lib/seo';
+import {pageCopy} from '@my-portfolio/content/data/site';
+import {jsonLDScript, pageSEO, personJSONLD} from '@my-portfolio/content/lib/seo';
 //Components:
 import {AboutMeCard} from '#/components/landing-page/about-me-card';
 import {CareerCard} from '#/components/landing-page/career-card';

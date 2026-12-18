@@ -1,6 +1,6 @@
 
 @import "tailwindcss";
-@source "../../../packages/shared-data";
+@source "../../../packages/content";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/lora";

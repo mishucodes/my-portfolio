@@ -1,9 +1,9 @@
 //Lib Functions:
-import {getBlogBySlug} from '@my-portfolio/shared-data/lib/blogs';
+import {getBlogBySlug} from '@my-portfolio/content/lib/blogs';
 //Content:
-import {fullName} from '@my-portfolio/shared-data/data/about-me';
+import {fullName} from '@my-portfolio/content/data/about-me';
 //SEO:
-import {blogPostingJSONLD, jsonLDScript, pageSEO} from '@my-portfolio/shared-data/lib/seo';
+import {blogPostingJSONLD, jsonLDScript, pageSEO} from '@my-portfolio/content/lib/seo';
 //Router:
 import {createFileRoute, notFound} from '@tanstack/react-router';
 //Components:

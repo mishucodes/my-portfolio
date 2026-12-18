@@ -11,4 +11,4 @@ export const Route = createFileRoute('/robots.txt')(
             },
     });
 //Lib functions:
-import {robotsFile} from '@my-portfolio/shared-data/lib/seo';
+import {robotsFile} from '@my-portfolio/content/lib/seo';

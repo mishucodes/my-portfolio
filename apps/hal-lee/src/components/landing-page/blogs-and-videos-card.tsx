@@ -1,7 +1,7 @@
 //Content:
-import {fullName} from "@my-portfolio/shared-data/data/about-me";
-import {searchBlogsWithOptions} from "@my-portfolio/shared-data/lib/blogs";
-import {youtubeChannel} from "@my-portfolio/shared-data/data/my-videos";
+import {fullName} from "@my-portfolio/content/data/about-me";
+import {searchBlogsWithOptions} from "@my-portfolio/content/lib/blogs";
+import {youtubeChannel} from "@my-portfolio/content/data/my-videos";
 //Components:
 import {NotebookPen} from "lucide-react";
 import {Book} from "./book/book";

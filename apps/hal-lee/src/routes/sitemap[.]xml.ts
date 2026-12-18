@@ -21,5 +21,5 @@ export const Route = createFileRoute('/sitemap.xml')(
             },
     });
 //Lib functions:
-import {searchBlogsWithOptions} from '@my-portfolio/shared-data/lib/blogs';
-import {sitemapFile} from '@my-portfolio/shared-data/lib/seo';
+import {searchBlogsWithOptions} from '@my-portfolio/content/lib/blogs';
+import {sitemapFile} from '@my-portfolio/content/lib/seo';
