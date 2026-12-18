@@ -1,4 +1,5 @@
-import {aboutMyself, groupedLinks} from "@my-portfolio/content/data/about-me";
+import {aboutMyself} from "@my-portfolio/content/about-the-person/basic-information";
+import {groupedLinks} from "@my-portfolio/content/about-the-person/contact-details-and-links";
 
 export function Footer()
 {

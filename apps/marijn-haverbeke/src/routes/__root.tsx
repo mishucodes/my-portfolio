@@ -5,7 +5,7 @@ import {TanStackDevtools} from '@tanstack/react-devtools';
 import appCss from '../styles.css?url';
 
 //Content:
-import {aboutMyself, fullName, roleTitles} from '@my-portfolio/content/data/about-me';
+import {aboutMyself, fullName, roleTitles} from '@my-portfolio/content/about-the-person/basic-information';
 //Components:
 import {ThemeProvider} from '#/components/ui/theme/theme-provider';
 import {Header} from '#/components/header';

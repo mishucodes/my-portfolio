@@ -1,5 +1,5 @@
 //Content:
-import {currentlyLearning, techStack} from "@my-portfolio/content/data/tech-stack";
+import {currentlyLearning, techStack} from "@my-portfolio/content/about-the-person/tech-stack";
 
 //Toolbox Card:
 export function ToolboxCard()

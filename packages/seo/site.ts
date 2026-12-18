@@ -1,5 +1,6 @@
 //Content:
-import {fullName, roleTitles, twitterProfileLink} from "@my-portfolio/content/data/about-me";
+import {fullName, roleTitles} from "@my-portfolio/content/about-the-person/basic-information";
+import {twitterProfileLink} from "@my-portfolio/content/about-the-person/contact-details-and-links";
 
 //Basics:
 export const siteUrl = "https://www.manishgoyal.dev";

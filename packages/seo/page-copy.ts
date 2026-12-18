@@ -1,5 +1,5 @@
 //Content:
-import {fullName, roleTitles, shortDescription} from "@my-portfolio/content/data/about-me";
+import {fullName, roleTitles, shortDescription} from "@my-portfolio/content/about-the-person/basic-information";
 
 //Pages:
 export const pageCopy =

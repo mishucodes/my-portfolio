@@ -2,7 +2,8 @@
 import type {ComponentProps} from "react";
 //Content:
 import type {Blog} from "@my-portfolio/content/types/blogs";
-import {basedIn, fullName, githubProfileLink, linkedinProfileLink, monochromePortrait, roleTitles, shortDescription, twitterProfileLink, youtubeChannelLink} from "@my-portfolio/content/data/about-me";
+import {basedIn, fullName, monochromePortrait, roleTitles, shortDescription} from "@my-portfolio/content/about-the-person/basic-information";
+import {githubProfileLink, linkedinProfileLink, twitterProfileLink, youtubeChannelLink} from "@my-portfolio/content/about-the-person/contact-details-and-links";
 //SEO:
 import {ogImage, siteUrl} from "./site";
 

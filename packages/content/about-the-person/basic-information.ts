@@ -51,7 +51,6 @@ export const highlights =
     "Freelancing since June 2026, building websites for real clients",
     "Writing long-form articles about the fundamentals of the web",
 ];
-export const callToAction = "Hiring for legal-tech, full-stack or frontend? Email me. I'd love to talk.";
 
 //Personal Facts:
 export const personalFacts =
@@ -67,24 +66,4 @@ export const personalFacts =
 ];
 
 //Images:
-export {default as monochromePortrait} from "../images/my-images/portrait-monochrome.png";
-
-//Documents:
-export {default as cvFile} from "../documents/manish-goyal-cv.pdf";
-
-//Links:
-export const githubProfileLink = "https://github.com/mishucodes";
-export const linkedinProfileLink = "https://www.linkedin.com/in/manishgoyal-dev/";
-export const twitterProfileLink = "https://x.com/manishgoyaldev";
-export const youtubeChannelLink = "https://www.youtube.com/@manishgoyaldev";
-export const personalEmail = "manishgoyal5683@gmail.com";
-
-//Grouped Links:
-export const groupedLinks =
-[
-    {label: "GitHub", href: githubProfileLink},
-    {label: "LinkedIn", href: linkedinProfileLink},
-    {label: "Twitter", href: twitterProfileLink},
-    {label: "YouTube", href: youtubeChannelLink},
-    {label: "Email", href: `mailto:${personalEmail}`},
-]
+export {default as monochromePortrait} from "../images/portraits/portrait-monochrome.png";

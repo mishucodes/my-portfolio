@@ -1,9 +1,9 @@
 //Blog Markdowns:
-import codeByCharlesPetzold_blog from "../blogs/code-by-charles-petzold.md?raw";
-import eloquentJavaScript_blog from "../blogs/eloquent-js-by-marijn-haverbeke.md?raw";
-import introductionToHTML_blog from "../blogs/introduction-to-html.md?raw";
-import aiAsAPersonalBureaucrat_blog from "../blogs/ai-as-a-personal-bureaucrat.md?raw";
-import whatIsAiEngineering_blog from "../blogs/what-is-ai-engineering.md?raw";
+import codeByCharlesPetzold_blog from "../full-page-copy-in-markdown/blogs/code-by-charles-petzold.md?raw";
+import eloquentJavaScript_blog from "../full-page-copy-in-markdown/blogs/eloquent-js-by-marijn-haverbeke.md?raw";
+import introductionToHTML_blog from "../full-page-copy-in-markdown/blogs/introduction-to-html.md?raw";
+import aiAsAPersonalBureaucrat_blog from "../full-page-copy-in-markdown/blogs/ai-as-a-personal-bureaucrat.md?raw";
+import whatIsAiEngineering_blog from "../full-page-copy-in-markdown/blogs/what-is-ai-engineering.md?raw";
 //Cover Images:
 import grandesChroniquesDeFrance_image from "../images/blog-covers/grandes-chroniques-de-france.png";
 import codeByCharlesPetzold_image from "../images/blog-covers/code-charles-petzold.png";

@@ -1,7 +1,8 @@
 //Dependencies:
 import {cn} from "cn";
 //Content:
-import {fullName, githubProfileLink, linkedinProfileLink, twitterProfileLink} from "@my-portfolio/content/data/about-me";
+import {fullName} from "@my-portfolio/content/about-the-person/basic-information";
+import {githubProfileLink, linkedinProfileLink, twitterProfileLink} from "@my-portfolio/content/about-the-person/contact-details-and-links";
 //Shadcn classes:
 import {buttonVariants} from "./ui/button";
 //Components:

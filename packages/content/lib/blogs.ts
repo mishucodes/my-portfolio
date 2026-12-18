@@ -1,6 +1,6 @@
 import {blogCategories} from "../types/blogs";
 import type {Blog, BlogCategoriesUnion} from "../types/blogs";
-import {blogs} from "../data/blogs";
+import {blogs} from "../about-the-person/blogs";
 import type {SchemaToFilterBlogs} from "../schemas/blogs";
 
 //01. Get by slug:

@@ -1,4 +1,4 @@
-import {videos, youtubeChannel} from "@my-portfolio/content/data/my-videos";
+import {videos, youtubeChannel} from "@my-portfolio/content/about-the-person/videos";
 import {formatMonthYear} from "./format-date";
 
 export function VideosPage()

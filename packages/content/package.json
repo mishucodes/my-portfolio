@@ -3,14 +3,18 @@
   "type": "module",
   "private": true,
   "exports": {
-    "./data/about-me": "./data/about-me.ts",
-    "./data/tech-stack": "./data/tech-stack.ts",
-    "./data/career": "./data/career.ts",
-    "./data/projects": "./data/projects.ts",
+    "./about-the-person/basic-information": "./about-the-person/basic-information.ts",
+    "./about-the-person/contact-details-and-links": "./about-the-person/contact-details-and-links.ts",
+    "./about-the-person/career": "./about-the-person/career.ts",
+    "./about-the-person/projects": "./about-the-person/projects.ts",
+    "./about-the-person/tech-stack": "./about-the-person/tech-stack.ts",
+    "./about-the-person/videos": "./about-the-person/videos.ts",
+    "./about-the-person/blogs": "./about-the-person/blogs.ts",
+    "./shared-across-the-website/calls-to-action": "./shared-across-the-website/calls-to-action.ts",
+    "./shared-across-the-website/downloads": "./shared-across-the-website/downloads.ts",
     "./types/blogs": "./types/blogs.ts",
     "./lib/blogs": "./lib/blogs.ts",
-    "./schemas/blogs": "./schemas/blogs.ts",
-    "./data/my-videos": "./data/my-videos.ts"
+    "./schemas/blogs": "./schemas/blogs.ts"
   },
   "dependencies": {
     "zod": "^4.6.7"

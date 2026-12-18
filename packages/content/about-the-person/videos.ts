@@ -1,4 +1,4 @@
-import {youtubeChannelLink} from "./about-me";
+import {youtubeChannelLink} from "./contact-details-and-links";
 
 export const youtubeChannel =
 {

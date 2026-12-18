@@ -1,7 +1,7 @@
 //Lib Functions:
 import {getBlogBySlug} from '@my-portfolio/content/lib/blogs';
+import {fullName} from '@my-portfolio/content/about-the-person/basic-information';
 //Content:
-import {fullName} from '@my-portfolio/content/data/about-me';
 //SEO:
 import {blogPostingJSONLD, jsonLDScript, pageSEO} from '@my-portfolio/seo/head-tags';
 //Router:

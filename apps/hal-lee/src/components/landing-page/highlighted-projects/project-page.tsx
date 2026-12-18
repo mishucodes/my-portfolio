@@ -1,4 +1,4 @@
-import type {Project} from "@my-portfolio/content/data/projects";
+import type {Project} from "@my-portfolio/content/about-the-person/projects";
 
 export function ProjectPage({project}: {project: Project})
 {

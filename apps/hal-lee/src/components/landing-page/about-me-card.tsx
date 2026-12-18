@@ -1,5 +1,6 @@
 //Content:
-import {aboutMyself, fullName, groupedLinks, monochromePortrait, personalFacts, roleTitles} from "@my-portfolio/content/data/about-me";
+import {aboutMyself, fullName, monochromePortrait, personalFacts, roleTitles} from "@my-portfolio/content/about-the-person/basic-information";
+import {groupedLinks} from "@my-portfolio/content/about-the-person/contact-details-and-links";
 
 //Receipt Edge:
 const receiptTeeth =

@@ -1,5 +1,5 @@
 //Content:
-import {projects} from "@my-portfolio/content/data/projects";
+import {projects} from "@my-portfolio/content/about-the-person/projects";
 
 //Component:
 export function Projects()
