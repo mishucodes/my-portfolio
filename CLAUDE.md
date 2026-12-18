@@ -33,5 +33,6 @@ My personal portfolio, built several times in different visual styles. It's a Tu
 - `apps/hal-lee`: the portfolio in the style inspired by Hal Lee
 - `apps/marijn-haverbeke`: the portfolio in the style of Marijn Haverbeke's site (marijnhaverbeke.nl)
 - `packages/content`: the single source of content (projects, media, blogs and so on) that every style app reads from
+- `packages/seo`: page titles and descriptions, head tags and JSON-LD, robots.txt, sitemap and llms.txt, icons and the share card
 
 Content belongs in `content`, never inside a style app. Each app only handles how that content looks.

@@ -1,0 +1,17 @@
+{
+  "name": "@my-portfolio/seo",
+  "type": "module",
+  "private": true,
+  "exports": {
+    "./head-tags": "./head-tags.ts",
+    "./page-copy": "./page-copy.ts",
+    "./site": "./site.ts",
+    "./site-files": "./site-files.ts"
+  },
+  "dependencies": {
+    "@my-portfolio/content": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3"
+  }
+}

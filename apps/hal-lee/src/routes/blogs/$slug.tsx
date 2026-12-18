@@ -3,7 +3,7 @@ import {getBlogBySlug} from '@my-portfolio/content/lib/blogs';
 //Content:
 import {fullName} from '@my-portfolio/content/data/about-me';
 //SEO:
-import {blogPostingJSONLD, jsonLDScript, pageSEO} from '@my-portfolio/content/lib/seo';
+import {blogPostingJSONLD, jsonLDScript, pageSEO} from '@my-portfolio/seo/head-tags';
 //Router:
 import {createFileRoute, notFound} from '@tanstack/react-router';
 //Components:

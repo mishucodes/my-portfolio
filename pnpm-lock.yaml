@@ -29,6 +29,9 @@ importers:
       '@my-portfolio/content':
         specifier: workspace:*
         version: link:../../packages/content
+      '@my-portfolio/seo':
+        specifier: workspace:*
+        version: link:../../packages/seo
       '@tailwindcss/vite':
         specifier: ^4.1.18
         version: 4.3.5(vite@8.4.0(@types/node@22.20.7)(jiti@2.7.0))
@@ -202,6 +205,12 @@ importers:
       zod:
         specifier: ^4.6.7
         version: 4.6.7
+
+  packages/seo:
+    dependencies:
+      '@my-portfolio/content':
+        specifier: workspace:*
+        version: link:../content
     devDependencies:
       '@types/react':
         specifier: ^19.3.3

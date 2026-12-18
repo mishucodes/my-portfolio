@@ -22,4 +22,4 @@ export const Route = createFileRoute('/sitemap.xml')(
     });
 //Lib functions:
 import {searchBlogsWithOptions} from '@my-portfolio/content/lib/blogs';
-import {sitemapFile} from '@my-portfolio/content/lib/seo';
+import {sitemapFile} from '@my-portfolio/seo/site-files';

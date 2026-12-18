@@ -2,8 +2,8 @@
 import {searchBlogsWithOptions} from '@my-portfolio/content/lib/blogs';
 import {schemaToFilterBlogs} from '@my-portfolio/content/schemas/blogs';
 //SEO:
-import {pageCopy} from '@my-portfolio/content/data/site';
-import {pageSEO} from '@my-portfolio/content/lib/seo';
+import {pageCopy} from '@my-portfolio/seo/page-copy';
+import {pageSEO} from '@my-portfolio/seo/head-tags';
 //Router:
 import {createFileRoute} from '@tanstack/react-router';
 export const Route = createFileRoute('/blogs/')(
